@@ -533,7 +533,7 @@ cariche di rilievo (*il Re / il re*). Maiuscola di riguardo *La, Le* nelle lette
 
 ## IL PUNTO NELLE ABBREVIAZIONI E SIGLE
 
-- **Contrazione** (restano iniziale e finale): punto interno/finale — *ill.mo*, *f.lli*, *ca.*
+- **Contrazione:** conserva l’inizio e la parte finale della parola. La posizione del punto segue la convenzione redazionale.
 - **Troncamento per iniziali:** punto finale — *dott.*, *prof.*, *ecc.*, *pag./pagg.*,
   *art./artt.*, *vol./voll.*; lettera singola raddoppiata al plurale: *p./pp.*, *v./vv.*
 - **Abbreviazioni composte:** iniziali col punto — *c.p.c.*, *G.U.*, *D.P.R.*, *s.l.m.*

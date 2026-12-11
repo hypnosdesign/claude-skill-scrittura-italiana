@@ -28,13 +28,15 @@ marketplaceFiles.set(voiceScript, voiceTool)
 
 const directoryFiles = new Map(common)
 const directoryManifest = JSON.parse(readFileSync(join(marketplacePlugin, manifest), 'utf8'))
-directoryManifest.version = '2.21.1'
+directoryManifest.version = '2.21.2'
 directoryManifest.privacyPolicyUrl = `${directoryManifest.repository}/blob/main/PRIVACY.md`
 directoryManifest.supportUrl = `${directoryManifest.repository}/issues`
 directoryManifest.documentationUrl = directoryManifest.homepage
 directoryFiles.set(manifest, Buffer.from(`${JSON.stringify(directoryManifest, null, 2)}\n`))
 const instructions = common.get(skillDocument).toString('utf8')
   .replace(/^allowed-tools:.*\n/m, '')
+  .replace(/^compatibility:.*\n/m, '')
+  .replace('Wikipedia:Signs of AI writing]', '«Signs of AI writing», voce di Wikipedia]')
   .replace(/Osservazioni e misure seguono `references\/voce-autore\.md`; lo strumento\n  di conteggio è facoltativo e si esegue solo su richiesta\./,
     'Per il confronto, segui la scheda in `references/voce-autore.md`.')
   .replace('confronto facoltativo delle misure di una riscrittura', 'confronto tra campioni e riscrittura')
@@ -63,6 +65,8 @@ const punctuationGuide = join(skill, 'references', 'punteggiatura.md')
 for (const path of skillFiles.map(file => join(skill, file))) {
   const editorialText = directoryFiles.get(path).toString('utf8')
     .replace(citationLink, '$1')
+    .replace('**Contrazione** (restano iniziale e finale): punto interno/finale — `ill.mo`, `f.lli`, `ca.`',
+      '**Contrazione:** conserva l’inizio e la parte finale della parola. La posizione del punto segue la convenzione redazionale.')
     .replace(/`([^`\n]+)`/g, (span, example) => {
       if (/^[\w/-]+\.md$/.test(example)) return span
       if (path !== punctuationGuide && !example.endsWith('!')) return span

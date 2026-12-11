@@ -15,7 +15,6 @@ description: |
   lingua (virgola, due punti, virgolette; qual è, un po', da/dà, sé
   stesso, congiuntivo).
 license: CC-BY-SA-4.0
-compatibility: claude-code claude-desktop opencode claude.ai
 metadata:
   version: "2.21.0"
   language: it
@@ -480,7 +479,7 @@ E quando la revisione prosegue su più turni (chat o file, vale lo stesso):
   2003) e *Manuale di retorica* (Bompiani). Dubbi ed errori comuni: M. Trinci, *Le basi
   proprio della grammatica* (Bompiani, 2019). Concetti e regole sono patrimonio classico e
   fatti della lingua; testi ed esempi della skill sono rielaborazioni originali.
-- Stile/anti-AI: adattamento italiano di Wikipedia:Signs of AI writing
+- Stile/anti-AI: adattamento italiano di «Signs of AI writing», voce di Wikipedia
   (WikiProject AI Cleanup), ampliato per i tic dell'italiano.
 - Costruzione del testo, antilingua, affettazione e cliché: C. Giunta, *Come non scrivere*
   (UTET, 2018); con i classici a cui rimanda — I. Calvino, *L'antilingua* (1965); G. Orwell,
