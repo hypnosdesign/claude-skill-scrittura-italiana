@@ -7,6 +7,9 @@ il [Versionamento Semantico](https://semver.org/lang/it/).
 
 ## [Unreleased]
 
+- Il marketplace distribuisce il plugin da una cartella dedicata con una sola
+  skill, i riferimenti e il misuratore della voce. La CI verifica che la copia
+  distribuita corrisponda ai file sorgente.
 - Contrasto delle liste corretto sulle superfici chiare, fascia dei dati centrata
   sulla griglia e sezione delle prove allineata. Titoli e copy più compatti,
   feedback dei controlli brevi e compatibili con le preferenze di movimento ridotto.

@@ -19,9 +19,10 @@ if (!source) {
 
 const mismatches = []
 
-const plugin = JSON.parse(read('.claude-plugin/plugin.json'))
+const pluginManifest = 'plugins/scrittura-italiana/.claude-plugin/plugin.json'
+const plugin = JSON.parse(read(pluginManifest))
 if (plugin.version !== source) {
-  mismatches.push(`.claude-plugin/plugin.json: versione ${plugin.version} ≠ frontmatter ${source}`)
+  mismatches.push(`${pluginManifest}: versione ${plugin.version} ≠ frontmatter ${source}`)
 }
 
 for (const name of ['README.md', 'FAQ.md', 'ESEMPI.md']) {

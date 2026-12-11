@@ -4,15 +4,25 @@ on:
   pull_request:
     paths:
       - ".claude-plugin/**"
+      - "plugins/scrittura-italiana/**"
+      - "LICENSE"
       - "SKILL.md"
       - "references/**"
+      - "scripts/check-versions.mjs"
+      - "scripts/confronta-voce.mjs"
+      - "scripts/sync-plugin.mjs"
       - ".github/workflows/plugin-quality.yml"
   push:
     branches: [main]
     paths:
       - ".claude-plugin/**"
+      - "plugins/scrittura-italiana/**"
+      - "LICENSE"
       - "SKILL.md"
       - "references/**"
+      - "scripts/check-versions.mjs"
+      - "scripts/confronta-voce.mjs"
+      - "scripts/sync-plugin.mjs"
       - ".github/workflows/plugin-quality.yml"
 
 permissions:
@@ -26,9 +36,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Verifica i file distribuiti con il plugin
+        run: |
+          node scripts/sync-plugin.mjs
+          node scripts/check-versions.mjs
       - name: Installa il validatore Claude Code
         run: npm install --global @anthropic-ai/claude-code@2.1.278
       - name: Valida il plugin
-        run: claude plugin validate .claude-plugin/plugin.json --strict
+        run: claude plugin validate plugins/scrittura-italiana/.claude-plugin/plugin.json --strict
       - name: Valida il marketplace
         run: claude plugin validate .claude-plugin/marketplace.json --strict

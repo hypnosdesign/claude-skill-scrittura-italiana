@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "scrittura-italiana",
-      "source": "./",
+      "source": "./plugins/scrittura-italiana",
       "description": "Skill editoriale per scrivere, correggere e rendere naturali i testi italiani senza cambiarne il significato."
     }
   ]

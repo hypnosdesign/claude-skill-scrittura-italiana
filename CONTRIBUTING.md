@@ -56,12 +56,13 @@ Questa skill ha una linea precisa. Per restare coerenti:
 
 ## Marketplace e release
 
-Il repository è anche un marketplace Claude Code con un solo plugin. Il manifest
-`.claude-plugin/plugin.json` carica `SKILL.md` dalla radice tramite `"skills": "./"`;
-i riferimenti restano in `references/`, senza copie da sincronizzare.
+Il marketplace punta a `plugins/scrittura-italiana/`, che distribuisce solo il
+manifest e i file necessari alla skill. Modifica `SKILL.md`, `references/` e il
+misuratore della voce nella radice del repository. Rigenera quindi la copia
+distribuita con `node scripts/sync-plugin.mjs --write` e includila nel commit.
 
 A ogni release aggiorna `metadata.version` in `SKILL.md` e `version` in
-`.claude-plugin/plugin.json`, insieme ai badge e al CHANGELOG. Claude Code usa la
+`plugins/scrittura-italiana/.claude-plugin/plugin.json`, insieme ai badge e al CHANGELOG. Claude Code usa la
 versione del plugin per decidere se sostituire la copia in cache: un commit con
 la stessa versione non distribuisce nuovi contenuti agli utenti già installati.
 La versione è dichiarata soltanto nel manifest del plugin, non nel catalogo.
@@ -70,7 +71,8 @@ Prima di pubblicare, verifica con Claude Code 2.1.278 o successivo:
 
 ```bash
 node scripts/check-versions.mjs
-claude plugin validate .claude-plugin/plugin.json --strict
+node scripts/sync-plugin.mjs
+claude plugin validate plugins/scrittura-italiana/.claude-plugin/plugin.json --strict
 claude plugin validate .claude-plugin/marketplace.json --strict
 ```
 
