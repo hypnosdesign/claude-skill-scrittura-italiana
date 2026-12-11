@@ -27,7 +27,11 @@ marketplaceFiles.set(join(skill, voiceScript), voiceTool)
 marketplaceFiles.set(voiceScript, voiceTool)
 
 const directoryFiles = new Map(common)
-directoryFiles.set(manifest, readFileSync(join(marketplacePlugin, manifest)))
+const directoryManifest = JSON.parse(readFileSync(join(marketplacePlugin, manifest), 'utf8'))
+directoryManifest.privacyPolicyUrl = `${directoryManifest.repository}/blob/main/plugins/scrittura-italiana-directory/PRIVACY.md`
+directoryManifest.supportUrl = `${directoryManifest.repository}/issues`
+directoryManifest.documentationUrl = directoryManifest.homepage
+directoryFiles.set(manifest, Buffer.from(`${JSON.stringify(directoryManifest, null, 2)}\n`))
 const instructions = common.get(skillDocument).toString('utf8')
   .replace(/^allowed-tools:.*\n/m, '')
   .replace(/Osservazioni e misure seguono `references\/voce-autore\.md`; lo strumento\n  di conteggio è facoltativo e si esegue solo su richiesta\./,
@@ -53,7 +57,7 @@ directoryFiles.set(voiceGuide, Buffer.from(voiceText.slice(0, measurementStart) 
   + (nextSection === -1 ? '' : voiceText.slice(nextSection))))
 
 syncPlugin(marketplacePlugin, marketplaceFiles, [manifest])
-syncPlugin(directoryPlugin, directoryFiles, ['README.md', join('.claude-plugin', 'icon.png')])
+syncPlugin(directoryPlugin, directoryFiles, ['README.md', 'PRIVACY.md', join('.claude-plugin', 'icon.png')])
 
 function syncPlugin(plugin, sources, maintainedFiles) {
   if (process.argv.includes('--write')) {

@@ -9,3 +9,9 @@ divulgazione.
 Per iniziare, incolla il testo o descrivi cosa vuoi scrivere. Indica il
 destinatario, il tono e il tipo di intervento che desideri, per esempio una
 correzione dei refusi o una revisione per rendere il testo più leggibile.
+
+## Esempi di richieste
+
+- «Correggi refusi e punteggiatura di questa email. Mantieni il tono colloquiale.»
+- «Riscrivi questo avviso per chi frequenta la biblioteca per la prima volta. Mantieni date, orari e condizioni.»
+- «Spiegami se la virgola cambia il senso di “I partecipanti, che hanno inviato il modulo, riceveranno una conferma”.»

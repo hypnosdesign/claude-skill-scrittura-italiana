@@ -8,5 +8,13 @@
   "homepage": "https://hypnosdesign.github.io/claude-skill-scrittura-italiana/",
   "repository": "https://github.com/hypnosdesign/claude-skill-scrittura-italiana",
   "license": "CC-BY-SA-4.0",
-  "keywords": ["italiano", "scrittura", "editoria", "humanizer"]
+  "keywords": [
+    "italiano",
+    "scrittura",
+    "editoria",
+    "humanizer"
+  ],
+  "privacyPolicyUrl": "https://github.com/hypnosdesign/claude-skill-scrittura-italiana/blob/main/plugins/scrittura-italiana-directory/PRIVACY.md",
+  "supportUrl": "https://github.com/hypnosdesign/claude-skill-scrittura-italiana/issues",
+  "documentationUrl": "https://hypnosdesign.github.io/claude-skill-scrittura-italiana/"
 }
