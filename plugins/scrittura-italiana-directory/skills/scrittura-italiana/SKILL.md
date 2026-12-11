@@ -102,7 +102,7 @@ unifica correttezza, chiarezza, efficacia e naturalezza.
 
 ## Instradamento — il contratto di lettura minima
 
-Questo SKILL.md contiene il modello e i precetti ad alta frequenza; **il mestiere fine vive
+Questa guida contiene il modello e i precetti ad alta frequenza; **il mestiere fine vive
 nei riferimenti**, e va letto *prima* di produrre l'output, non dopo — **anche quando l'output
 è breve** (un discorso d'occasione, una spiegazione divulgativa, un'email di sostanza, una
 traduzione di poche righe): la brevità non esonera dalla lettura minima. Aperture minime per

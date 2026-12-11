@@ -28,7 +28,7 @@ marketplaceFiles.set(voiceScript, voiceTool)
 
 const directoryFiles = new Map(common)
 const directoryManifest = JSON.parse(readFileSync(join(marketplacePlugin, manifest), 'utf8'))
-directoryManifest.version = '2.21.2'
+directoryManifest.version = '2.21.3'
 directoryManifest.privacyPolicyUrl = `${directoryManifest.repository}/blob/main/PRIVACY.md`
 directoryManifest.supportUrl = `${directoryManifest.repository}/issues`
 directoryManifest.documentationUrl = directoryManifest.homepage
@@ -36,6 +36,7 @@ directoryFiles.set(manifest, Buffer.from(`${JSON.stringify(directoryManifest, nu
 const instructions = common.get(skillDocument).toString('utf8')
   .replace(/^allowed-tools:.*\n/m, '')
   .replace(/^compatibility:.*\n/m, '')
+  .replace('Questo SKILL.md contiene', 'Questa guida contiene')
   .replace('Wikipedia:Signs of AI writing]', '«Signs of AI writing», voce di Wikipedia]')
   .replace(/Osservazioni e misure seguono `references\/voce-autore\.md`; lo strumento\n  di conteggio è facoltativo e si esegue solo su richiesta\./,
     'Per il confronto, segui la scheda in `references/voce-autore.md`.')
