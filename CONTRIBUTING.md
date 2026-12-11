@@ -58,8 +58,13 @@ Questa skill ha una linea precisa. Per restare coerenti:
 
 Il marketplace punta a `plugins/scrittura-italiana/`, che distribuisce solo il
 manifest e i file necessari alla skill. Modifica `SKILL.md`, `references/` e il
-misuratore della voce nella radice del repository. Rigenera quindi la copia
-distribuita con `node scripts/sync-plugin.mjs --write` e includila nel commit.
+misuratore della voce nella radice del repository. Rigenera le copie distribuite
+con `node scripts/sync-plugin.mjs --write` e includile nel commit.
+
+Per la Claude Directory, nel portale imposta `plugins/scrittura-italiana-directory`
+come percorso del plugin e segui il branch `main`. Questa variante contiene la
+skill e i riferimenti, con un confronto qualitativo della voce. È distribuita
+senza il misuratore eseguibile e senza permessi preapprovati.
 
 A ogni release aggiorna `metadata.version` in `SKILL.md` e `version` in
 `plugins/scrittura-italiana/.claude-plugin/plugin.json`, insieme ai badge e al CHANGELOG. Claude Code usa la
@@ -73,6 +78,7 @@ Prima di pubblicare, verifica con Claude Code 2.1.278 o successivo:
 node scripts/check-versions.mjs
 node scripts/sync-plugin.mjs
 claude plugin validate plugins/scrittura-italiana/.claude-plugin/plugin.json --strict
+claude plugin validate plugins/scrittura-italiana-directory/.claude-plugin/plugin.json --strict
 claude plugin validate .claude-plugin/marketplace.json --strict
 ```
 

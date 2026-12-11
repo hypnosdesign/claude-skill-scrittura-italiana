@@ -5,6 +5,7 @@ on:
     paths:
       - ".claude-plugin/**"
       - "plugins/scrittura-italiana/**"
+      - "plugins/scrittura-italiana-directory/**"
       - "LICENSE"
       - "SKILL.md"
       - "references/**"
@@ -17,6 +18,7 @@ on:
     paths:
       - ".claude-plugin/**"
       - "plugins/scrittura-italiana/**"
+      - "plugins/scrittura-italiana-directory/**"
       - "LICENSE"
       - "SKILL.md"
       - "references/**"
@@ -41,8 +43,10 @@ jobs:
           node scripts/sync-plugin.mjs
           node scripts/check-versions.mjs
       - name: Installa il validatore Claude Code
-        run: npm install --global @anthropic-ai/claude-code@2.1.278
+        run: npm install --global @anthropic-ai/claude-code@2.1.327
       - name: Valida il plugin
         run: claude plugin validate plugins/scrittura-italiana/.claude-plugin/plugin.json --strict
+      - name: Valida il plugin per la Directory
+        run: claude plugin validate plugins/scrittura-italiana-directory/.claude-plugin/plugin.json --profile directory --strict
       - name: Valida il marketplace
         run: claude plugin validate .claude-plugin/marketplace.json --strict

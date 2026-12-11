@@ -5,48 +5,85 @@ import { dirname, join, relative } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
-const plugin = join(root, 'plugins/scrittura-italiana')
+const marketplacePlugin = join(root, 'plugins/scrittura-italiana')
+const directoryPlugin = join(root, 'plugins/scrittura-italiana-directory')
 const skill = join('skills', 'scrittura-italiana')
+const skillDocument = join(skill, 'SKILL.md')
+const voiceGuide = join(skill, 'references', 'voce-autore.md')
 const voiceScript = join('scripts', 'confronta-voce.mjs')
+const manifest = join('.claude-plugin', 'plugin.json')
 const references = readdirSync(join(root, 'references'), { withFileTypes: true })
   .filter(entry => entry.isFile() && entry.name.endsWith('.md'))
   .map(entry => join('references', entry.name))
-const skillFiles = ['SKILL.md', voiceScript, ...references]
-const copies = skillFiles.map(path => [join(skill, path), path])
-// La guida della skill usa anche il percorso relativo a CLAUDE_PLUGIN_ROOT.
-copies.push([voiceScript, voiceScript])
-const sources = new Map(copies.map(([target, source]) => [target, readFileSync(join(root, source))]))
+const skillFiles = ['SKILL.md', ...references]
+const common = new Map(skillFiles.map(path => [join(skill, path), readFileSync(join(root, path))]))
 const license = readFileSync(join(root, 'LICENSE'), 'utf8')
-sources.set('LICENSE', Buffer.from(`${license.trimEnd()}\n`))
+common.set('LICENSE', Buffer.from(`${license.trimEnd()}\n`))
 
-if (process.argv.includes('--write')) {
-  rmSync(join(plugin, skill), { recursive: true, force: true })
-  for (const [path, content] of sources) {
-    const target = join(plugin, path)
-    mkdirSync(dirname(target), { recursive: true })
-    writeFileSync(target, content)
-  }
+const marketplaceFiles = new Map(common)
+const voiceTool = readFileSync(join(root, voiceScript))
+// La guida usa il percorso relativo sia alla skill sia alla radice del plugin.
+marketplaceFiles.set(join(skill, voiceScript), voiceTool)
+marketplaceFiles.set(voiceScript, voiceTool)
+
+const directoryFiles = new Map(common)
+directoryFiles.set(manifest, readFileSync(join(marketplacePlugin, manifest)))
+const instructions = common.get(skillDocument).toString('utf8')
+  .replace(/^allowed-tools:.*\n/m, '')
+  .replace(/Osservazioni e misure seguono `references\/voce-autore\.md`; lo strumento\n  di conteggio è facoltativo e si esegue solo su richiesta\./,
+    'Per il confronto, segui la scheda in `references/voce-autore.md`.')
+  .replace('confronto facoltativo delle misure di una riscrittura', 'confronto tra campioni e riscrittura')
+directoryFiles.set(skillDocument, Buffer.from(instructions))
+
+const voiceText = common.get(voiceGuide).toString('utf8')
+const measurementHeading = '\n## 4. Confronto facoltativo delle misure\n'
+const measurementStart = voiceText.indexOf(measurementHeading)
+if (measurementStart === -1) {
+  throw new Error('Aggiorna la variante Directory dopo la modifica alla guida della voce')
 }
+const nextSection = voiceText.indexOf('\n## ', measurementStart + measurementHeading.length)
+const comparison = `
+## 4. Confrontare i campioni e la riscrittura
 
-const entries = existsSync(plugin) ? readdirSync(plugin, { recursive: true, withFileTypes: true }) : []
-const stale = new Set(sources.keys())
-const manifest = join('.claude-plugin', 'plugin.json')
-stale.add(manifest)
-for (const entry of entries) {
-  if (entry.isDirectory()) continue
-  const file = join(entry.parentPath, entry.name)
-  const path = relative(plugin, file)
-  if (entry.isFile() && (path === manifest || sources.get(path)?.equals(readFileSync(file)))) {
-    stale.delete(path)
+Scegli passaggi con funzione e registro comparabili. Per ogni differenza rilevante,
+riporta un esempio dal campione e uno dalla riscrittura. Verifica se la differenza
+risponde al brief o rischia di attenuare un tratto documentato della voce.
+`
+directoryFiles.set(voiceGuide, Buffer.from(voiceText.slice(0, measurementStart) + comparison
+  + (nextSection === -1 ? '' : voiceText.slice(nextSection))))
+
+syncPlugin(marketplacePlugin, marketplaceFiles, [manifest])
+syncPlugin(directoryPlugin, directoryFiles, ['README.md', join('.claude-plugin', 'icon.png')])
+
+function syncPlugin(plugin, sources, maintainedFiles) {
+  if (process.argv.includes('--write')) {
+    rmSync(join(plugin, skill), { recursive: true, force: true })
+    for (const [path, content] of sources) {
+      const target = join(plugin, path)
+      mkdirSync(dirname(target), { recursive: true })
+      writeFileSync(target, content)
+    }
+  }
+
+  const entries = existsSync(plugin) ? readdirSync(plugin, { recursive: true, withFileTypes: true }) : []
+  const stale = new Set([...sources.keys(), ...maintainedFiles])
+  for (const entry of entries) {
+    if (entry.isDirectory()) continue
+    const file = join(entry.parentPath, entry.name)
+    const path = relative(plugin, file)
+    if (entry.isFile() && (maintainedFiles.includes(path) || sources.get(path)?.equals(readFileSync(file)))) {
+      stale.delete(path)
+    } else {
+      stale.add(path)
+    }
+  }
+
+  const label = relative(root, plugin)
+  if (stale.size) {
+    console.error(`${label}: verifica ${[...stale].sort().join(', ')}`)
+    console.error('Esegui node scripts/sync-plugin.mjs --write per rigenerare le copie')
+    process.exitCode = 1
   } else {
-    stale.add(path)
+    console.log(`${label}: ${sources.size + maintainedFiles.length} file verificati`)
   }
-}
-
-if (stale.size) {
-  console.error(`File del plugin da sincronizzare: ${[...stale].sort().join(', ')}`)
-  console.error('Esegui node scripts/sync-plugin.mjs --write')
-  process.exitCode = 1
-} else {
-  console.log(`Plugin sincronizzato (${sources.size} file distribuiti più il manifest)`)
 }
