@@ -70,6 +70,14 @@ istruzioni o documento di riferimento. Caricamento, attivazione e strumenti
 dipendono dall'interfaccia; le valutazioni disponibili restano specifiche dei
 modelli e dei casi provati.
 
+### Come ricevo gli aggiornamenti in Claude Desktop?
+
+Aggiungi `hypnosdesign/claude-skill-scrittura-italiana` da **Plugins → Add → Add
+marketplace**, lascia attivo **Sync automatically** e installa `scrittura-italiana`.
+Per cercare aggiornamenti subito, usa **Check for updates** nel menu del marketplace.
+Se hai importato la skill come ZIP, carica il pacchetto della nuova release per
+aggiornarla. [Guida all'installazione](https://hypnosdesign.github.io/claude-skill-scrittura-italiana/installazione.html#desktop).
+
 ### Come la uso, in pratica?
 
 Caricala nel tuo assistente, poi chiedigli di scrivere o correggere un testo — dicendo **se è tuo o

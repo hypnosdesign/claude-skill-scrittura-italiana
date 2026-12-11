@@ -151,8 +151,8 @@ con gli stessi criteri editoriali, rispettando comandi, nomi di file, esempi e d
 
 La release **2.21.0** aggiunge una decima guida per il profilo di voce, un misuratore
 facoltativo e il controllo che il testo pubblicabile si regga senza la chat.
-Il marketplace e il plugin Claude Code, introdotti nella 2.20.0, gestiscono
-installazione e aggiornamenti. Il pacchetto contiene il nucleo completo: la variante
+Il marketplace GitHub permette di installare e aggiornare il plugin in Claude
+Desktop, Cowork, claude.ai e Claude Code. Il pacchetto contiene il nucleo completo: la variante
 compatta sperimentale **non è stata adottata**, perché nelle prove perdeva informazioni.
 Le [note della release](docs/releases/v2.21.0.md) riepilogano cosa cambia.
 
@@ -247,26 +247,19 @@ Riavvia/riapri Claude Code: la skill comparirà tra quelle disponibili.
 
 ### Claude Desktop / claude.ai
 
-Per installare il **plugin con aggiornamenti automatici**, apri **Customize → Plugins
-→ Add marketplace** e inserisci `hypnosdesign/claude-skill-scrittura-italiana`.
-Lascia attivo **Sync automatically**, fai clic su **Sync** e installa
-`scrittura-italiana` dal marketplace. Per una verifica manuale usa **Check for
-updates** nel menu del marketplace. [Guida di Claude](https://claude.com/docs/cowork/guide/plugins#use-a-git-repository-as-a-marketplace).
+Per installare il **plugin con aggiornamenti automatici**:
 
-Per l'installazione come skill singola:
+1. Apri **Plugins**. Se nella barra laterale vedi **Customize**, apri **Customize → Plugins**.
+2. Scegli **Add → Add marketplace** e inserisci `hypnosdesign/claude-skill-scrittura-italiana`.
+3. Lascia attivo **Sync automatically**, fai clic su **Sync** e installa `scrittura-italiana`.
 
-1. Scarica il pacchetto-skill **`scrittura-italiana-<versione>.zip`** dalle
-   [Release](https://github.com/hypnosdesign/claude-skill-scrittura-italiana/releases/latest)
-   (è l'asset allegato alla release — **non** il *Source code*:
-   quello impacchetta l'intero repo e l'uploader lo rifiuta con «exactly one SKILL.md»).
-2. Apri Claude → **Impostazioni → Capabilities (Funzionalità) → Skills**.
-3. **Carica** la cartella `scrittura-italiana` (o il suo `.zip`). I file in `references/`
-   viaggiano con la skill: la skill li legge dal proprio sandbox quando servono.
+Per cercare aggiornamenti subito, usa **Check for updates** nel menu del marketplace.
+[Guida di Claude](https://claude.com/docs/cowork/guide/plugins#use-a-git-repository-as-a-marketplace).
 
-> La funzionalità **Skills** nelle app consumer richiede che *code execution* sia attivo
-> (dipende dal piano: Pro/Max/Team/Enterprise). Se non vedi "Skills" in Impostazioni,
-> abilitala lì o aggiorna l'app. Claude Desktop e claude.ai condividono lo stesso account:
-> una skill caricata è disponibile in entrambi.
+Per il caricamento manuale, scarica l'asset **`scrittura-italiana-<versione>.zip`**
+dall'[ultima release](https://github.com/hypnosdesign/claude-skill-scrittura-italiana/releases/latest)
+e segui la procedura di importazione nella tua interfaccia. A ogni nuova versione
+che vuoi usare, carica di nuovo il pacchetto. [Guida al caricamento delle skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
 ### GPT, Qwen, DeepSeek, Gemini e altri LLM
 
@@ -481,6 +474,9 @@ The Claude Code marketplace and plugin were introduced in 2.20.0. Run
 `/plugin marketplace add hypnosdesign/claude-skill-scrittura-italiana`, then
 `/plugin install scrittura-italiana@scrittura-italiana` inside Claude Code.
 Enable auto-update for this marketplace under `/plugin` → **Marketplaces**.
+In Claude Desktop, Cowork, or on claude.ai, open **Plugins → Add → Add marketplace**,
+enter `hypnosdesign/claude-skill-scrittura-italiana`, leave **Sync automatically**
+enabled, then sync and install `scrittura-italiana`.
 The experimental compact variant is not included: it lost information in the
 comparison. Download the installable ZIP from the
 [latest release](https://github.com/hypnosdesign/claude-skill-scrittura-italiana/releases/latest).

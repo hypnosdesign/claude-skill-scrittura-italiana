@@ -10,6 +10,9 @@ il [Versionamento Semantico](https://semver.org/lang/it/).
 - Il marketplace distribuisce il plugin da una cartella dedicata con una sola
   skill, i riferimenti e il misuratore della voce. La CI verifica che la copia
   distribuita corrisponda ai file sorgente.
+- Documentata l'installazione del plugin con **Sync automatically** in Claude Desktop,
+  Cowork e claude.ai. Inviata l'11 dicembre 2026 una variante alla Claude Directory
+  con il confronto qualitativo della voce e l'informativa sul trattamento dei dati.
 - Contrasto delle liste corretto sulle superfici chiare, fascia dei dati centrata
   sulla griglia e sezione delle prove allineata. Titoli e copy più compatti,
   feedback dei controlli brevi e compatibili con le preferenze di movimento ridotto.

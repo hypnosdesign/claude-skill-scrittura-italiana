@@ -65,6 +65,8 @@ Per la Claude Directory, nel portale imposta `plugins/scrittura-italiana-directo
 come percorso del plugin e segui il branch `main`. Questa variante contiene la
 skill e i riferimenti, con un confronto qualitativo della voce. È distribuita
 senza il misuratore eseguibile e senza permessi preapprovati.
+Il manifest della variante collega l'[informativa sul trattamento dei dati](plugins/scrittura-italiana-directory/PRIVACY.md),
+le segnalazioni GitHub e la documentazione pubblica.
 
 A ogni release aggiorna `metadata.version` in `SKILL.md` e `version` in
 `plugins/scrittura-italiana/.claude-plugin/plugin.json`, insieme ai badge e al CHANGELOG. Claude Code usa la
