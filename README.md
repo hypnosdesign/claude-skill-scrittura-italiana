@@ -20,7 +20,7 @@
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 ![Version](https://img.shields.io/badge/version-2.22.0-blue.svg)
 
-🔗 **[Sito del progetto →](https://hypnosdesign.github.io/claude-skill-scrittura-italiana/)**
+**[Installa la skill](#installazione)** · **[Sito del progetto](https://hypnosdesign.github.io/claude-skill-scrittura-italiana/)**
 
 ## Cos'è
 
@@ -187,6 +187,16 @@ nel [seguito dell'audit](AUDIT-2026-09-SEGUITO.md).
 
 ## Installazione
 
+Scegli il percorso in base all'app che usi. Tieni attiva una sola copia della skill per app.
+
+| Se usi | Come iniziare | Come arrivano gli aggiornamenti |
+| --- | --- | --- |
+| Claude Desktop, Cowork o claude.ai | [Apri Scrittura Italiana nella Claude Directory](https://claude.ai/plugins/id/1b4b13d5-d458-495e-9649-1c1f6aae588e%40anthropic-plugin-directory) e premi **Add**. | Automatici quando la nuova versione viene pubblicata nella Directory. |
+| Claude Desktop con il misuratore della voce | [Aggiungi il catalogo GitHub](#claude-desktop-cowork-e-claudeai). | Automatici con **Sync automatically** attivo. |
+| Claude Code | [Installa dal marketplace](#marketplace-di-claude-code). | Automatici con **Enable auto-update** attivo. |
+| Codex o ChatGPT Desktop in locale | [Installa il plugin da terminale](#codex-e-chatgpt-desktop). | Aggiorna dal terminale con `codex plugin marketplace upgrade scrittura-italiana`. |
+| Skill caricata come ZIP | [Scarica il pacchetto della release](https://github.com/hypnosdesign/claude-skill-scrittura-italiana/releases/latest). | Scarica e carica il nuovo ZIP quando vuoi aggiornare. |
+
 ### Via `npx skills` (consigliato — multi-agente)
 
 Installazione in un comando, da [skills.sh](https://www.skills.sh) (rileva da solo gli agent
@@ -206,7 +216,7 @@ Con `npx skills update`, senza il nome, aggiorni tutte le skill gestite dal CLI.
 Gli aggiornamenti vanno avviati manualmente. Vedi la
 [documentazione di skills](https://github.com/vercel-labs/skills).
 
-### Claude Code — marketplace (consigliato per Claude Code)
+### Marketplace di Claude Code
 
 Esegui questi due comandi dentro Claude Code:
 
@@ -231,6 +241,9 @@ claude plugin update scrittura-italiana@scrittura-italiana
 
 Riapri Claude Code per caricare la versione aggiornata. Vedi la
 [documentazione sugli aggiornamenti](https://code.claude.com/docs/en/plugins/host-marketplace#keep-users-up-to-date).
+Se hai già aggiunto il plugin al tuo account su claude.ai, Claude Code 2.1.273 o successivo
+lo sincronizza all'avvio quando accedi con lo stesso account. In quel caso usa la copia
+sincronizzata. [Come funziona la sincronizzazione](https://code.claude.com/docs/en/plugins/loading#plugins-synced-from-claudeai).
 Se avevi già installato la skill con Git o `npx skills`, rimuovi quella copia quando
 passi al plugin, per evitare che Claude Code carichi due volte la stessa skill.
 
@@ -246,9 +259,15 @@ git clone https://github.com/hypnosdesign/claude-skill-scrittura-italiana \
 Oppure, per un singolo progetto, in `.claude/skills/scrittura-italiana` nella radice del repo.
 Riavvia/riapri Claude Code: la skill comparirà tra quelle disponibili.
 
-### Claude Desktop / claude.ai
+### Claude Desktop, Cowork e claude.ai
 
-Per installare il **plugin con aggiornamenti automatici**:
+Apri la [scheda Scrittura Italiana nella Claude Directory](https://claude.ai/plugins/id/1b4b13d5-d458-495e-9649-1c1f6aae588e%40anthropic-plugin-directory)
+e premi **Add**. Nelle nuove chat puoi chiedere «Usa Scrittura Italiana per correggere
+questa email». Le nuove versioni arrivano automaticamente quando vengono pubblicate.
+[Guida agli aggiornamenti di Claude](https://claude.com/docs/plugins/overview#manage-installed-plugins).
+
+Se ti serve il **misuratore della voce**, usa il plugin dal marketplace GitHub, il
+catalogo del progetto. Anche questa installazione può aggiornarsi automaticamente.
 
 1. Apri **Plugins**. Se nella barra laterale vedi **Customize**, apri **Customize → Plugins**.
 2. Scegli **Add → Add marketplace** e inserisci `hypnosdesign/claude-skill-scrittura-italiana`.
@@ -261,6 +280,25 @@ Per il caricamento manuale, scarica l'asset **`scrittura-italiana-<versione>.zip
 dall'[ultima release](https://github.com/hypnosdesign/claude-skill-scrittura-italiana/releases/latest)
 e segui la procedura di importazione nella tua interfaccia. A ogni nuova versione
 che vuoi usare, carica di nuovo il pacchetto. [Guida al caricamento delle skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
+### Codex e ChatGPT Desktop
+
+Installa [Codex CLI](https://learn.chatgpt.com/docs/cli), se ti manca. Apri il terminale
+ed esegui i due comandi, uno alla volta.
+
+```bash
+codex plugin marketplace add hypnosdesign/claude-skill-scrittura-italiana
+codex plugin add scrittura-italiana@scrittura-italiana
+```
+
+Avvia una nuova sessione in Codex, oppure riapri ChatGPT Desktop e cerca
+**Scrittura Italiana** in **Plugins** da **Work** o **Codex** sul computer.
+Quando esce una nuova versione, esegui questo comando nel terminale e avvia
+una nuova sessione.
+
+```bash
+codex plugin marketplace upgrade scrittura-italiana
+```
 
 ### GPT, Qwen, DeepSeek, Gemini e altri LLM
 
@@ -443,6 +481,11 @@ distilled from a library of Italian writing manuals (Serianni, Mortara Garavelli
 Pontiggia, Rigotti and others).
 
 ### Install
+
+In Claude Desktop, Cowork, or on claude.ai, open the
+[Scrittura Italiana listing](https://claude.ai/plugins/id/1b4b13d5-d458-495e-9649-1c1f6aae588e%40anthropic-plugin-directory)
+and select **Add**. Published updates arrive automatically. For a local plugin in
+Codex or ChatGPT Desktop, follow the [terminal steps](#codex-e-chatgpt-desktop).
 
 ```bash
 # Agents that support Agent Skills

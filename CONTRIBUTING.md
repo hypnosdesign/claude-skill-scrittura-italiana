@@ -67,22 +67,22 @@ skill e i riferimenti, con un confronto qualitativo della voce. È distribuita
 senza il misuratore eseguibile e senza permessi preapprovati.
 Il manifest della variante collega l'[informativa sul trattamento dei dati](PRIVACY.md),
 le segnalazioni GitHub e la documentazione pubblica. I collegamenti alle fonti
-online della variante sono nel suo README. Per una nuova versione della Directory,
-aggiorna `directoryManifest.version` in `scripts/sync-plugin.mjs` e rigenera il pacchetto.
+online della variante sono nel suo README.
 
 A ogni release aggiorna `metadata.version` in `SKILL.md` e `version` in
-`plugins/scrittura-italiana/.claude-plugin/plugin.json`, insieme ai badge e al CHANGELOG. Claude Code usa la
-versione del plugin per decidere se sostituire la copia in cache: un commit con
-la stessa versione non distribuisce nuovi contenuti agli utenti già installati.
-La versione è dichiarata soltanto nel manifest del plugin, non nel catalogo.
+`plugins/scrittura-italiana/.claude-plugin/plugin.json`, insieme ai badge e al CHANGELOG.
+Esegui `node scripts/sync-plugin.mjs --write` per riportare la stessa versione nel
+manifest della Directory. Claude Code usa il numero di versione per decidere quando
+aggiornare la copia installata. La Directory acquisisce il nuovo commit da `main`
+e lo sottopone ai controlli prima di pubblicarlo. [Guida alla pubblicazione](https://claude.com/docs/plugins/submit#update-a-published-plugin).
 
-Prima di pubblicare, verifica con Claude Code 2.1.278 o successivo:
+Prima di pubblicare, esegui i controlli con Claude Code 2.1.327 o successivo.
 
 ```bash
 node scripts/check-versions.mjs
 node scripts/sync-plugin.mjs
 claude plugin validate plugins/scrittura-italiana/.claude-plugin/plugin.json --strict
-claude plugin validate plugins/scrittura-italiana-directory/.claude-plugin/plugin.json --strict
+claude plugin validate plugins/scrittura-italiana-directory/.claude-plugin/plugin.json --profile directory --strict
 claude plugin validate .claude-plugin/marketplace.json --strict
 ```
 

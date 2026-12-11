@@ -70,13 +70,16 @@ istruzioni o documento di riferimento. Caricamento, attivazione e strumenti
 dipendono dall'interfaccia; le valutazioni disponibili restano specifiche dei
 modelli e dei casi provati.
 
-### Come ricevo gli aggiornamenti in Claude Desktop?
+### Devo reinstallare la skill a ogni aggiornamento?
 
-Aggiungi `hypnosdesign/claude-skill-scrittura-italiana` da **Plugins → Add → Add
-marketplace**, lascia attivo **Sync automatically** e installa `scrittura-italiana`.
-Per cercare aggiornamenti subito, usa **Check for updates** nel menu del marketplace.
-Se hai importato la skill come ZIP, carica il pacchetto della nuova release per
-aggiornarla. [Guida all'installazione](https://hypnosdesign.github.io/claude-skill-scrittura-italiana/installazione.html#desktop).
+- **Installata dalla Claude Directory.** Claude aggiorna il plugin quando viene pubblicata una nuova versione.
+- **Installata aggiungendo GitHub in Claude Desktop.** Attiva **Sync automatically** oppure usa **Check for updates** dal menu del marketplace.
+- **Sincronizzata dall’account Claude in Claude Code.** Accedi con lo stesso account e il plugin si sincronizza all’avvio.
+- **Installata dal marketplace di Claude Code.** Apri `/plugin` → **Marketplaces** → **scrittura-italiana** e attiva **Enable auto-update**.
+- **Installata come plugin locale in Codex o ChatGPT Desktop.** Da terminale esegui `codex plugin marketplace upgrade scrittura-italiana`.
+- **Caricata come ZIP.** Scarica e carica il pacchetto della nuova release.
+
+Trovi i passaggi completi nella [guida all'installazione e agli aggiornamenti](https://hypnosdesign.github.io/claude-skill-scrittura-italiana/installazione.html#aggiornare).
 
 ### Come la uso, in pratica?
 

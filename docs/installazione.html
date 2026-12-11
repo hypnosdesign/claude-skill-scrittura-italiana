@@ -4,16 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Usare la skill con GPT, Claude, Qwen e altri LLM</title>
-  <meta name="description" content="Installa Scrittura italiana in Claude Desktop, Cowork e Claude Code con il marketplace GitHub. Usa il file unico con GPT, Qwen e DeepSeek.">
+  <meta name="description" content="Installa e aggiorna Scrittura italiana in Claude, Codex e ChatGPT Desktop. La guida spiega anche come usare il file unico con GPT, Qwen e DeepSeek.">
   <link rel="canonical" href="https://hypnosdesign.github.io/claude-skill-scrittura-italiana/installazione.html">
-  <meta property="og:locale" content="it_IT"><meta property="og:type" content="website"><meta property="og:title" content="Usare la skill con GPT, Claude, Qwen e altri LLM"><meta property="og:description" content="Installa Scrittura italiana in Claude Desktop, Cowork e Claude Code con il marketplace GitHub. Usa il file unico con GPT, Qwen e DeepSeek."><meta property="og:url" content="https://hypnosdesign.github.io/claude-skill-scrittura-italiana/installazione.html">
+  <meta property="og:locale" content="it_IT"><meta property="og:type" content="website"><meta property="og:title" content="Usare la skill con GPT, Claude, Qwen e altri LLM"><meta property="og:description" content="Installa e aggiorna Scrittura italiana in Claude, Codex e ChatGPT Desktop. La guida spiega anche come usare il file unico con GPT, Qwen e DeepSeek."><meta property="og:url" content="https://hypnosdesign.github.io/claude-skill-scrittura-italiana/installazione.html">
   <meta property="og:image" content="https://hypnosdesign.github.io/claude-skill-scrittura-italiana/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Scrittura italiana: correggere, chiarire e riscrivere con gli LLM">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Usare la skill con GPT, Claude, Qwen e altri LLM">
-  <meta name="twitter:description" content="Installa Scrittura italiana in Claude Desktop, Cowork e Claude Code con il marketplace GitHub. Usa il file unico con GPT, Qwen e DeepSeek.">
+  <meta name="twitter:description" content="Installa e aggiorna Scrittura italiana in Claude, Codex e ChatGPT Desktop. La guida spiega anche come usare il file unico con GPT, Qwen e DeepSeek.">
   <meta name="twitter:image" content="https://hypnosdesign.github.io/claude-skill-scrittura-italiana/assets/og-image.png">
   <meta name="twitter:image:alt" content="Scrittura italiana: correggere, chiarire e riscrivere con gli LLM">
   <meta name="theme-color" content="#2154c9">
@@ -30,7 +30,7 @@
         "@id": "https://hypnosdesign.github.io/claude-skill-scrittura-italiana/installazione.html#pagina",
         "url": "https://hypnosdesign.github.io/claude-skill-scrittura-italiana/installazione.html",
         "name": "Usare la skill con GPT, Claude, Qwen e altri LLM",
-        "description": "Installa Scrittura italiana in Claude Desktop, Cowork e Claude Code con il marketplace GitHub. Usa il file unico con GPT, Qwen e DeepSeek.",
+        "description": "Installa e aggiorna Scrittura italiana in Claude, Codex e ChatGPT Desktop. La guida spiega anche come usare il file unico con GPT, Qwen e DeepSeek.",
         "inLanguage": "it",
         "isPartOf": {
           "@id": "https://hypnosdesign.github.io/claude-skill-scrittura-italiana/#sito"
@@ -53,22 +53,35 @@
   </div></header>
 
   <main id="contenuto">
-    <header class="page-hero"><div class="shell"><h1 class="page-title">Usare la skill con il tuo LLM.</h1><p>Puoi usare le stesse istruzioni editoriali con GPT, Claude, Qwen, DeepSeek e altri LLM. Scegli il formato in base al supporto dell’interfaccia: Agent Skills oppure un file completo in Markdown.</p><div class="meta-line"><span>Versione <span data-project-version>2.22.0</span></span><span>Licenza CC BY-SA 4.0</span></div></div></header>
+    <header class="page-hero"><div class="shell"><h1 class="page-title">Installare e aggiornare la skill.</h1><p>Scegli l’app che usi e segui i passaggi. Se hai già installato la skill, vai a <a href="#aggiornare">come aggiornarla</a>.</p><div class="meta-line"><span>Versione <span data-project-version>2.22.0</span></span><span>Licenza CC BY-SA 4.0</span></div></div></header>
 
     <div class="doc-shell">
-      <nav class="toc" aria-label="Indice della pagina"><p>In questa pagina</p><ol><li><a href="#npx">Installazione rapida</a></li><li><a href="#claude-code">Claude Code</a></li><li><a href="#desktop">Claude Desktop</a></li><li><a href="#altri">GPT, Qwen, DeepSeek e altri LLM</a></li><li><a href="#uso">Come usarla</a></li><li><a href="#aggiornare">Aggiornare</a></li></ol></nav>
+      <nav class="toc" aria-label="Indice della pagina"><p>In questa pagina</p><ol><li><a href="#desktop">Claude Desktop, Cowork e claude.ai</a></li><li><a href="#claude-code">Claude Code</a></li><li><a href="#codex">Codex e ChatGPT Desktop</a></li><li><a href="#npx">Installazione con npx skills</a></li><li><a href="#altri">GPT, Qwen, DeepSeek e altri LLM</a></li><li><a href="#uso">Come usarla</a></li><li><a href="#aggiornare">Aggiornare</a></li></ol></nav>
 
       <article class="doc-content">
-        <section id="npx">
-          <h2>Installazione rapida</h2>
-          <p>Se hai Node installato, il comando seguente rileva gli agenti compatibili presenti sul computer.</p>
-          <div class="command"><code id="cmd-npx" tabindex="-1">npx skills add hypnosdesign/claude-skill-scrittura-italiana</code><button class="copy-button" type="button" data-copy="cmd-npx">Copia</button></div>
-          <p>Controlla sempre la destinazione proposta dal comando prima di confermare.</p>
+        <section id="desktop">
+          <h2>Claude Desktop, Cowork e claude.ai</h2>
+          <h3>Plugin dalla Claude Directory</h3>
+          <p>Apri la <a href="https://claude.ai/plugins/id/1b4b13d5-d458-495e-9649-1c1f6aae588e%40anthropic-plugin-directory">scheda Scrittura Italiana</a> nel catalogo di Claude e fai clic su <strong>Add</strong>. In una nuova chat prova a chiedere «Usa Scrittura Italiana per correggere questa email» e incolla il testo. Riceverai automaticamente le nuove versioni pubblicate nella Directory.</p>
+          <h3>Plugin dal marketplace GitHub</h3>
+          <p>Il catalogo GitHub del progetto include anche il misuratore della voce.</p>
+          <ol>
+            <li>Apri <strong>Plugins</strong>. Se nella barra laterale vedi <strong>Customize</strong>, apri <strong>Customize → Plugins</strong>.</li>
+            <li>Scegli <strong>Add → Add marketplace</strong> e incolla l’indirizzo qui sotto.</li>
+            <li>Lascia attivo <strong>Sync automatically</strong>, fai clic su <strong>Sync</strong> e installa <code>scrittura-italiana</code> dal catalogo appena aggiunto.</li>
+          </ol>
+          <div class="command"><code id="cmd-desktop-marketplace" tabindex="-1">hypnosdesign/claude-skill-scrittura-italiana</code><button class="copy-button" type="button" data-copy="cmd-desktop-marketplace">Copia</button></div>
+          <p>Per i dettagli sull’installazione del plugin, consulta la <a href="https://claude.com/docs/cowork/guide/plugins#use-a-git-repository-as-a-marketplace">guida di Claude</a>.</p>
+          <h3>Caricamento manuale come skill</h3>
+          <p>Scarica il pacchetto <code>scrittura-italiana-&lt;versione&gt;.zip</code> dall’<a href="https://github.com/hypnosdesign/claude-skill-scrittura-italiana/releases/latest">ultima release</a>. Importalo seguendo la <a href="https://support.claude.com/en/articles/12512180-use-skills-in-claude">guida al caricamento delle skill</a>. Per aggiornare la skill, dovrai ripetere questi passaggi con il nuovo ZIP.</p>
+          <p>Tieni attiva una sola copia della skill per app.</p>
         </section>
 
         <section id="claude-code">
           <h2>Claude Code</h2>
-          <h3>Marketplace (consigliato per Claude Code)</h3>
+          <h3>Plugin già aggiunto al tuo account Claude</h3>
+          <p>Se l’hai aggiunto su claude.ai, ti basta accedere a Claude Code con lo stesso account. Dalla versione 2.1.273, Claude Code sincronizza il plugin all’avvio. <a href="https://code.claude.com/docs/en/plugins/loading#plugins-synced-from-claudeai">Guida alla sincronizzazione</a>.</p>
+          <h3>Installazione dal marketplace GitHub</h3>
           <p>Esegui questi due comandi dentro Claude Code, poi riapri la sessione.</p>
           <div class="command"><code id="cmd-marketplace" tabindex="-1">/plugin marketplace add hypnosdesign/claude-skill-scrittura-italiana</code><button class="copy-button" type="button" data-copy="cmd-marketplace">Copia</button></div>
           <div class="command"><code id="cmd-plugin" tabindex="-1">/plugin install scrittura-italiana@scrittura-italiana</code><button class="copy-button" type="button" data-copy="cmd-plugin">Copia</button></div>
@@ -80,18 +93,19 @@
           <div class="callout"><h3>Come si attiva</h3><p>La descrizione della skill intercetta richieste di scrittura, correzione, revisione, argomentazione e dubbi sulla lingua italiana. Puoi anche nominarla esplicitamente.</p></div>
         </section>
 
-        <section id="desktop">
-          <h2>Claude Desktop, Cowork e claude.ai</h2>
-          <h3>Plugin dal marketplace con aggiornamenti automatici</h3>
-          <ol>
-            <li>Apri <strong>Plugins</strong>. Se nella barra laterale vedi <strong>Customize</strong>, apri <strong>Customize → Plugins</strong>.</li>
-            <li>Scegli <strong>Add → Add marketplace</strong> e inserisci il repository.</li>
-            <li>Lascia attivo <strong>Sync automatically</strong>, fai clic su <strong>Sync</strong> e installa <code>scrittura-italiana</code> dal marketplace.</li>
-          </ol>
-          <div class="command"><code id="cmd-desktop-marketplace" tabindex="-1">hypnosdesign/claude-skill-scrittura-italiana</code><button class="copy-button" type="button" data-copy="cmd-desktop-marketplace">Copia</button></div>
-          <p>Per i dettagli sull'installazione del plugin, consulta la <a href="https://claude.com/docs/cowork/guide/plugins#use-a-git-repository-as-a-marketplace">guida di Claude</a>.</p>
-          <h3>Caricamento manuale come skill</h3>
-          <p>Scarica l'asset <code>scrittura-italiana-&lt;versione&gt;.zip</code> dall'<a href="https://github.com/hypnosdesign/claude-skill-scrittura-italiana/releases/latest">ultima release</a>. Per importarlo, segui la <a href="https://support.claude.com/en/articles/12512180-use-skills-in-claude">guida al caricamento delle skill</a> per la tua interfaccia.</p>
+        <section id="codex">
+          <h2>Codex e ChatGPT Desktop</h2>
+          <p>Per installare il plugin sul computer, installa prima <a href="https://learn.chatgpt.com/docs/cli">Codex CLI</a> se ti manca. Apri il terminale ed esegui questi due comandi, uno alla volta.</p>
+          <div class="command"><code id="cmd-codex-marketplace" tabindex="-1">codex plugin marketplace add hypnosdesign/claude-skill-scrittura-italiana</code><button class="copy-button" type="button" data-copy="cmd-codex-marketplace">Copia</button></div>
+          <div class="command"><code id="cmd-codex-plugin" tabindex="-1">codex plugin add scrittura-italiana@scrittura-italiana</code><button class="copy-button" type="button" data-copy="cmd-codex-plugin">Copia</button></div>
+          <p>Avvia una nuova sessione in Codex oppure riapri ChatGPT Desktop. Nell’app, cerca <strong>Scrittura Italiana</strong> in <strong>Plugins</strong> da <strong>Work</strong> o <strong>Codex</strong> sul computer. Per la chat di ChatGPT puoi usare il <a href="#altri">file in un solo documento</a>.</p>
+        </section>
+
+        <section id="npx">
+          <h2>Installazione con npx skills</h2>
+          <p>Se hai Node installato, il comando seguente rileva gli agenti compatibili presenti sul computer.</p>
+          <div class="command"><code id="cmd-npx" tabindex="-1">npx skills add hypnosdesign/claude-skill-scrittura-italiana</code><button class="copy-button" type="button" data-copy="cmd-npx">Copia</button></div>
+          <p>Controlla la destinazione proposta dal comando prima di confermare.</p>
         </section>
 
         <section id="altri">
@@ -124,14 +138,21 @@
 
         <section id="aggiornare">
           <h2>Aggiornare la skill</h2>
-          <h3>Plugin in Claude Desktop, Cowork e claude.ai</h3>
-          <p>Con <strong>Sync automatically</strong> attivo, Claude sincronizza gli aggiornamenti dal repository GitHub. Per cercarli subito, scegli <strong>Check for updates</strong> nel menu del marketplace. Se hai caricato una skill come ZIP, carica il pacchetto della nuova release per aggiornarla.</p>
-          <h3>Plugin in Claude Code</h3>
+          <h3>Claude Directory</h3>
+          <p>Claude aggiorna il plugin quando viene pubblicata una nuova versione nella Directory. <a href="https://claude.com/docs/plugins/overview#manage-installed-plugins">Guida agli aggiornamenti di Claude</a>.</p>
+          <h3>Marketplace GitHub aggiunto in Claude Desktop, Cowork o claude.ai</h3>
+          <p>Con <strong>Sync automatically</strong> attivo, Claude sincronizza gli aggiornamenti da GitHub. Per cercarli subito, scegli <strong>Check for updates</strong> nel menu del marketplace.</p>
+          <h3>Marketplace aggiunto in Claude Code</h3>
           <p>Per ricevere aggiornamenti automatici, apri <code>/plugin</code>, vai in <em>Marketplaces</em>, seleziona <code>scrittura-italiana</code> e abilita <em>Enable auto-update</em>. Per i marketplace aggiunti dall'utente, l'opzione è disattivata per impostazione predefinita.</p>
-          <p>Per aggiornare manualmente, esegui questi comandi nel terminale e riapri Claude Code:</p>
+          <p>Per aggiornare manualmente, esegui questi comandi nel terminale e riapri Claude Code.</p>
           <div class="command"><code id="cmd-marketplace-update" tabindex="-1">claude plugin marketplace update scrittura-italiana</code><button class="copy-button" type="button" data-copy="cmd-marketplace-update">Copia</button></div>
           <div class="command"><code id="cmd-plugin-update" tabindex="-1">claude plugin update scrittura-italiana@scrittura-italiana</code><button class="copy-button" type="button" data-copy="cmd-plugin-update">Copia</button></div>
           <p>Vedi la <a href="https://code.claude.com/docs/en/plugins/host-marketplace#keep-users-up-to-date">documentazione sugli aggiornamenti</a> di Claude Code.</p>
+          <h3>Plugin locale in Codex o ChatGPT Desktop</h3>
+          <p>Quando esce una nuova versione, esegui questo comando nel terminale e avvia una nuova sessione.</p>
+          <div class="command"><code id="cmd-codex-update" tabindex="-1">codex plugin marketplace upgrade scrittura-italiana</code><button class="copy-button" type="button" data-copy="cmd-codex-update">Copia</button></div>
+          <h3>Skill caricata come ZIP</h3>
+          <p>Scarica il nuovo ZIP dall’<a href="https://github.com/hypnosdesign/claude-skill-scrittura-italiana/releases/latest">ultima release</a> e caricalo come hai fatto per la prima installazione.</p>
           <h3>Installazione con npx skills</h3>
           <p>Aggiorna questa skill con il CLI di <a href="https://github.com/vercel-labs/skills">skills.sh</a>. Gli aggiornamenti sono manuali; senza il nome della skill, <code>npx skills update</code> aggiorna tutte le skill gestite dal CLI.</p>
           <div class="command"><code id="cmd-skills-update" tabindex="-1">npx skills update scrittura-italiana</code><button class="copy-button" type="button" data-copy="cmd-skills-update">Copia</button></div>
