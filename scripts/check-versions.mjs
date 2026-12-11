@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Guardia di coerenza della versione dichiarata nei vari canali.
 //
-// Fonte di verità: il frontmatter di SKILL.md. Il manifest del plugin, i badge
+// Fonte di verità: il frontmatter di SKILL.md. I manifest delle due varianti, i badge
 // di README/FAQ/ESEMPI e la prima release del CHANGELOG devono coincidere.
 
 import { readFileSync } from 'node:fs'
@@ -19,10 +19,12 @@ if (!source) {
 
 const mismatches = []
 
-const pluginManifest = 'plugins/scrittura-italiana/.claude-plugin/plugin.json'
-const plugin = JSON.parse(read(pluginManifest))
-if (plugin.version !== source) {
-  mismatches.push(`${pluginManifest}: versione ${plugin.version} ≠ frontmatter ${source}`)
+for (const variant of ['scrittura-italiana', 'scrittura-italiana-directory']) {
+  const pluginManifest = `plugins/${variant}/.claude-plugin/plugin.json`
+  const plugin = JSON.parse(read(pluginManifest))
+  if (plugin.version !== source) {
+    mismatches.push(`${pluginManifest}: versione ${plugin.version} ≠ frontmatter ${source}`)
+  }
 }
 
 for (const name of ['README.md', 'FAQ.md', 'ESEMPI.md']) {
@@ -40,4 +42,4 @@ if (mismatches.length) {
   for (const m of mismatches) console.error(`errore: ${m}`)
   process.exit(1)
 }
-console.log(`versione coerente: ${source} (frontmatter, plugin, badge README/FAQ/ESEMPI, CHANGELOG)`)
+console.log(`versione coerente: ${source} (frontmatter, plugin marketplace e Directory, badge README/FAQ/ESEMPI, CHANGELOG)`)

@@ -28,7 +28,8 @@ marketplaceFiles.set(voiceScript, voiceTool)
 
 const directoryFiles = new Map(common)
 const directoryManifest = JSON.parse(readFileSync(join(marketplacePlugin, manifest), 'utf8'))
-directoryManifest.version = '2.21.4'
+// Una sola versione per entrambe le varianti: quella del manifest del marketplace,
+// che check-versions.mjs tiene allineata al frontmatter di SKILL.md.
 directoryManifest.privacyPolicyUrl = `${directoryManifest.repository}/blob/main/PRIVACY.md`
 directoryManifest.supportUrl = `${directoryManifest.repository}/issues`
 directoryManifest.documentationUrl = directoryManifest.homepage

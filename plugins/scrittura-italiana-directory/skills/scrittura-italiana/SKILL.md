@@ -16,7 +16,7 @@ description: |
   stesso, congiuntivo).
 license: CC-BY-SA-4.0
 metadata:
-  version: "2.21.0"
+  version: "2.22.0"
   language: it
 ---
 

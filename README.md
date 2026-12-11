@@ -18,7 +18,7 @@
 
 [![Sito](https://img.shields.io/badge/sito-scrittura--italiana-9c2a1f.svg)](https://hypnosdesign.github.io/claude-skill-scrittura-italiana/)
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
-![Version](https://img.shields.io/badge/version-2.21.0-blue.svg)
+![Version](https://img.shields.io/badge/version-2.22.0-blue.svg)
 
 🔗 **[Sito del progetto →](https://hypnosdesign.github.io/claude-skill-scrittura-italiana/)**
 
@@ -149,12 +149,13 @@ con gli stessi criteri editoriali, rispettando comandi, nomi di file, esempi e d
 
 ## Stato e verifiche
 
-La release **2.21.0** aggiunge una decima guida per il profilo di voce, un misuratore
-facoltativo e il controllo che il testo pubblicabile si regga senza la chat.
+La release **2.22.0** porta la skill nella Claude Directory, con le stesse regole e
+gli stessi dieci riferimenti; il misuratore facoltativo della voce resta nel marketplace
+e nello ZIP. Marketplace e Directory condividono ora un solo numero di versione.
 Il marketplace GitHub permette di installare e aggiornare il plugin in Claude
 Desktop, Cowork, claude.ai e Claude Code. Il pacchetto contiene il nucleo completo: la variante
 compatta sperimentale **non è stata adottata**, perché nelle prove perdeva informazioni.
-Le [note della release](docs/releases/v2.21.0.md) riepilogano cosa cambia.
+Le [note della release](docs/releases/v2.22.0.md) riepilogano cosa cambia.
 
 La suite comprende **75 casi: 69 di sviluppo e 6 held-out**. I sei held-out restano
 fuori dalle prove usate per correggere la skill. I test deterministici verificano gli
@@ -468,8 +469,9 @@ do not establish that Italian instructions alone improve model output.
 
 ### Release status and limits
 
-Version **2.21.0** adds a reusable voice profile, optional local measurements
-and a check that publishable documents make sense without the originating chat.
+Version **2.22.0** brings the skill to the Claude Directory with the same rules and
+ten references; the optional voice measurement tool stays in the marketplace and ZIP.
+The marketplace and the Directory now share a single version number.
 The Claude Code marketplace and plugin were introduced in 2.20.0. Run
 `/plugin marketplace add hypnosdesign/claude-skill-scrittura-italiana`, then
 `/plugin install scrittura-italiana@scrittura-italiana` inside Claude Code.

@@ -7,12 +7,19 @@ il [Versionamento Semantico](https://semver.org/lang/it/).
 
 ## [Unreleased]
 
+## [2.22.0] — 2026-12-11
+
+- Pubblicata sulla Claude Directory una variante del plugin con la skill e i dieci
+  riferimenti, il confronto qualitativo della voce e l'informativa sul trattamento
+  dei dati. È distribuita senza il misuratore eseguibile né permessi preapprovati;
+  i riferimenti sono citati per nome e i collegamenti alle fonti sono nel suo README.
+- Una sola versione per il marketplace e la Directory: lo script di sincronizzazione
+  la ricava da `SKILL.md` e la CI controlla entrambi i manifest.
 - Il marketplace distribuisce il plugin da una cartella dedicata con una sola
   skill, i riferimenti e il misuratore della voce. La CI verifica che la copia
   distribuita corrisponda ai file sorgente.
 - Documentata l'installazione del plugin con **Sync automatically** in Claude Desktop,
-  Cowork e claude.ai. Inviata l'11 dicembre 2026 una variante alla Claude Directory
-  con il confronto qualitativo della voce e l'informativa sul trattamento dei dati.
+  Cowork e claude.ai.
 - Contrasto delle liste corretto sulle superfici chiare, fascia dei dati centrata
   sulla griglia e sezione delle prove allineata. Titoli e copy più compatti,
   feedback dei controlli brevi e compatibili con le preferenze di movimento ridotto.
