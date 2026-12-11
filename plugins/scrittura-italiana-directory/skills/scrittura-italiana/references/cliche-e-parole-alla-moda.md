@@ -4,8 +4,8 @@ Repertorio di **parole e formule logorate dall'uso**: non sono *errori* (la ling
 codice della strada), ma suonano già sentite mille volte, e chi le usa mostra di pensare per
 frasi fatte. Evitarle è insieme questione di stile e di onestà intellettuale: il cattivo uso
 delle parole confina col cattivo uso del pensiero. Distillato da C. Giunta, *Come non
-scrivere* (UTET, 2018); esempi originali. Complementa `stile-naturale.md` (i tic dell'AI) e
-`retorica-efficacia.md` (i *tópoi* logori). `✓` = preferibile, `✗`/`⚠` = da evitare.
+scrivere* (UTET, 2018); esempi originali. Complementa `stile-naturale` (i tic dell'AI) e
+`retorica-efficacia` (i *tópoi* logori). `✓` = preferibile, `✗`/`⚠` = da evitare.
 
 > **Non un divieto, una guardia.** Si possono usare *con misura*, e a volte con ironia (*«la
 > tigre di Cremona», ma solo col sorriso*). Il problema è l'automatismo: la formula che si
@@ -35,7 +35,7 @@ darsi un tono:
 - **tempistica/tempistiche** → tempi.
 - **progettualità, professionalità** (astratti gonfi) → progetti / competenza, bravura.
 - **focalizzare, approcciare, rapportarsi, interloquire, discettare, enfatizzare** → mettere a
-  fuoco, affrontare, rivolgersi a, parlare con, sottolineare. (Vedi anche `stile-naturale.md`
+  fuoco, affrontare, rivolgersi a, parlare con, sottolineare. (Vedi anche `stile-naturale`
   → "parole di plastica".)
 - **interessante / importante** (i feticci da giudizio): aggettivi-jolly che si usano per non
   dire. *interessante* «si dice di solito da chi è disposto a provarne pochissimo, per quasi
@@ -110,7 +110,7 @@ Immagini ripetute fino a non far più immagine:
   parole/persone**, **un boato dentro l'anima**, **fare la differenza**, **fare i conti con**
   (per «affrontare»), **il deus ex machina**, **l'altra faccia della medaglia**, **la punta
   dell'iceberg**, **tirare le fila**.
-- → Una metafora vale se è *viva* e aggiunge senso (vedi `retorica-efficacia.md` §3a). Quella
+- → Una metafora vale se è *viva* e aggiunge senso (vedi `retorica-efficacia` §3a). Quella
   morta non è ornamento: è zavorra. Se non te ne viene una tua, di' la cosa alla lettera.
 - ⚠ **Comicità involontaria:** due metafore morte accostate riattivano il senso letterale e
   diventano assurde. ✗ *sull'orlo del baratro, il governo deve fare un passo avanti* (= cadere);
@@ -148,7 +148,7 @@ medicina, tecnologia.
 - **Chiuse vuote:** *la scienza ha ancora molto da insegnarci, ulteriori ricerche saranno
   necessarie, i risultati aprono nuove domande* (sempre vere, mai informative).
 - → Sostituisci coi fatti: cosa è stato fatto, da chi, con quale metodo, con quale margine. (Vedi
-  `spiegare-con-chiarezza.md` §8 e `stile-naturale.md` §1.)
+  `spiegare-con-chiarezza` §8 e `stile-naturale` §1.)
 
 ## In sintesi
 

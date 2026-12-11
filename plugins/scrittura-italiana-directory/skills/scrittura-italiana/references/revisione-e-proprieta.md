@@ -1,7 +1,7 @@
 # Revisione e proprietà della parola
 
 Riferimento sul **mestiere micro**: scegliere la parola necessaria (*proprietas*, *le mot
-juste*) e rivedere il testo a freddo. Dove `stile-naturale.md` insegna a *togliere* lo slop,
+juste*) e rivedere il testo a freddo. Dove `stile-naturale` insegna a *togliere* lo slop,
 qui si impara a *trovare* la precisione e a *limare*. Distillato da G. Pontiggia, *Per scrivere
 bene imparate a nuotare*, e M. Birattari, *È più facile scrivere bene che scrivere male*;
 citazioni brevi e attribuite, esempi originali.
@@ -16,7 +16,7 @@ citazioni brevi e attribuite, esempi originali.
 La parola lunga ed elevata *sembra* più precisa; quasi sempre non lo è. Pontiggia: «Alle
 elementari avevo creduto di imparare che *recarsi* era meglio di *andare*. Mi ci sono voluti
 decenni per capire che era vero il contrario.» È lo stesso principio dell'antilingua
-(`stile-naturale.md` §37): prima di scegliere la parola "elegante", chiediti se quella comune
+(`stile-naturale` §37): prima di scegliere la parola "elegante", chiediti se quella comune
 non dica la stessa cosa con più forza.
 
 Non è solo questione di semplicità: la parola comune ha **meno ramificazioni parassite**. Carver
@@ -39,7 +39,7 @@ contrasto, la necessità dell'originale.
   l'antitesi.
 
 > Diverso dal vizio opposto — la *variazione elegante* forzata, cioè cambiare parola pur di non
-> ripetere un nome (`stile-naturale.md` §11). Lì: non variare per vezzo. Qui: cerca *la* parola
+> ripetere un nome (`stile-naturale` §11). Lì: non variare per vezzo. Qui: cerca *la* parola
 > giusta, e se è già quella, ripetila senza paura.
 
 **La precisione è onestà** (Carver, via Pound: «una fondamentale accuratezza d'espressione è il solo
@@ -71,7 +71,7 @@ mattina **estremamente** gelida* fa meno freddo di *una mattina gelida*. *Sono *
 deciso* introduce già un dubbio; *sono deciso* no.
 
 > **Regola.** Prova a togliere *tutti* gli intensificatori. Dove la frase guadagna peso, lascia
-> il testo nudo. (Collega `stile-naturale.md` §15, avverbi in *-mente*.)
+> il testo nudo. (Collega `stile-naturale` §15, avverbi in *-mente*.)
 
 ### 3b. La ridondanza come spia del dubbio
 Chi è insicuro di ciò che dice tende ad **aggiungere** avverbi e aggettivi perentori, per
@@ -95,7 +95,7 @@ o incoerente, non funziona neanche in senso traslato.
 
 > **Regola.** Se non riesci a immaginare la metafora alla lettera senza ridere, cercane
 > un'altra. Se non te ne viene una tua, di' la cosa in modo diretto.
-> Sulle metafore *miste* (due immagini incompatibili nella stessa frase) vedi `stile-naturale.md`.
+> Sulle metafore *miste* (due immagini incompatibili nella stessa frase) vedi `stile-naturale`.
 
 ---
 

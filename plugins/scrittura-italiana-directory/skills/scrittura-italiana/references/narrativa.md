@@ -2,12 +2,12 @@
 
 Riferimento per chi scrive o revisiona **testi narrativi** (racconto, romanzo, scena). Non è
 un trattato di narratologia: raccoglie i nodi più utili a *valutare un'idea prima di scriverla*
-e a non spegnerla in revisione. Complementa `retorica-efficacia.md` (*dispositio*, che è
-architettura del discorso, non della storia) e `stile-naturale.md` (concretezza, voce).
+e a non spegnerla in revisione. Complementa `retorica-efficacia` (*dispositio*, che è
+architettura del discorso, non della storia) e `stile-naturale` (concretezza, voce).
 Distillato da M. Massai, *L'idea narrativa* (2015); esempi originali.
 
 > Per il resto la narrativa segue le stesse virtù del resto della skill: concretezza
-> (`stile-naturale.md` §42, *individuazione*), voce, ritmo variato, *less is more*. Qui ci sono
+> (`stile-naturale` §42, *individuazione*), voce, ritmo variato, *less is more*. Qui ci sono
 > i nodi propri del raccontare.
 
 ---
@@ -109,7 +109,7 @@ addormenta rimuginandole e ci si sveglia con la stessa urgenza.
 ## 6. La licenza richiede padronanza
 
 In narrativa molte "regole" della skill (punteggiatura piena, prosa lineare) possono essere
-infrante — ma come **licenza consapevole**, non per disattenzione (vedi `retorica-efficacia.md`
+infrante — ma come **licenza consapevole**, non per disattenzione (vedi `retorica-efficacia`
 → "Errore vs licenza").
 - McCarthy elimina quasi tutta la punteggiatura dei dialoghi; Saramago usa virgole al posto dei
   punti e non segna le domande. L'effetto è potentissimo *perché* nasce dal pieno controllo
@@ -178,7 +178,7 @@ lettore meriterebbe di vivere.
   li rimise dentro.*
 - **Il dettaglio "carico"** (Carver): un oggetto comune reso con precisione può avere «un potere
   immenso». Vale se **fa** qualcosa — rivela un personaggio, crea tensione, ritorna come immagine —
-  non se è inventario. (→ `stile-naturale.md` §42 *individuazione*; `revisione-e-proprieta.md` §3.)
+  non se è inventario. (→ `stile-naturale` §42 *individuazione*; `revisione-e-proprieta` §3.)
 
 ## 10. Dialogo
 
@@ -204,7 +204,7 @@ La descrizione che funziona non ferma l'azione per spiegare: si **intesse** ment
 - **Il dettaglio significativo,** non il catalogo: quello che, rileggendo, non puoi togliere (Čechov:
   «un pezzo di ghiaccio che non si scioglie»).
 - **Verbi e nomi forti** battono aggettivi e avverbi: non *camminava velocemente* ma *sfrecciava*
-  (→ `revisione-e-proprieta.md` §3, test bidirezionale dell'aggettivo).
+  (→ `revisione-e-proprieta` §3, test bidirezionale dell'aggettivo).
 - **Ambientazione:** se puoi togliere i personaggi dal luogo senza che cambi nulla, il luogo non
   lavora. Lo stesso posto cambia con l'ora e con lo stato d'animo di chi guarda (il punto di vista
   colora la scena, §4).
@@ -232,7 +232,7 @@ racconto a racconto). Nasce da scelte concrete: parole, lunghezza delle frasi, s
 - **Legata al punto di vista** (§4): in prima persona il lessico è quello del narratore (un lessico
   forbito in bocca a un bambino stona, salvo effetto voluto).
 - **Ritmo:** frasi brevi accelerano e colpiscono; lunghe avvolgono. Alterna di proposito; leggi ad
-  alta voce (→ `retorica-efficacia.md` §4).
+  alta voce (→ `retorica-efficacia` §4).
 - **Coerenza:** il difetto tipico è partire colloquiali e scivolare nel burocratico quando la storia
   «si fa seria». È incoerenza, non registro alto.
 
@@ -250,7 +250,7 @@ Non si dichiara, si lascia scoprire.
 
 Scrivere è riscrivere: la prima stesura è per te (capire la storia), le successive per il lettore
 (raccontarla). Carver riscriveva anche venti volte — non per pulizia ma per «avvicinarsi al cuore»
-della storia: a ogni passata capiva meglio cosa voleva dire (→ `revisione-e-proprieta.md` §5).
+della storia: a ogni passata capiva meglio cosa voleva dire (→ `revisione-e-proprieta` §5).
 
 **Prima il disegno grande, poi i dettagli:** 1) personaggi (desiderio chiaro? cambiano?); 2) trama
 (domanda drammatica aperta presto e risolta? causa-effetto?); 3) punto di vista (il migliore?

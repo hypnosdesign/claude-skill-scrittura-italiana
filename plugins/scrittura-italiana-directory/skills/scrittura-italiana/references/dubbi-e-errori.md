@@ -2,7 +2,7 @@
 
 Riferimento di **correttezza a livello di parola** (virtù *puritas*): accenti, omofoni,
 apostrofo, ortografia, plurali, pronomi, preposizioni, **morfosintassi** (verbo, articolo,
-comparativi, costrutti marcati). Complementa `punteggiatura.md` (che copre i segni). Regole
+comparativi, costrutti marcati). Complementa `punteggiatura` (che copre i segni). Regole
 sintetizzate da M. Trinci, *Le basi proprio della grammatica* (Bompiani, 2019) e dalle grammatiche
 di riferimento (Serianni; Dardano-Trifone, *Grammatica italiana*; Perini, *Grammatica italiana per
 tutti*); definizioni ed esempi originali. `✓` = corretto, `✗` = da evitare.
@@ -221,10 +221,10 @@ tutti*); definizioni ed esempi originali. `✓` = corretto, `✗` = da evitare.
 
 ## 10. Punteggiatura in chat e social (testo "non controllato")
 
-> ⚠ Nel web/social/chat valgono le **convenzioni da tastiera**: virgolette dritte o assenti
+> ⚠ Nel siti/social/chat valgono le **convenzioni da tastiera**: virgolette dritte o assenti
 > (mai pretendere i caporali « »), accenti "da tastiera" tollerati (`perche`, `e'`, `pero'`),
 > niente lineette lunghe. **Non sono errori**: sono scelte umane e di registro, non vanno
-> "corrette". Vedi `retorica-efficacia.md` §1 → livello di controllo del testo.
+> "corrette". Vedi `retorica-efficacia` §1 → livello di controllo del testo.
 
 - **Il punto a fine messaggio breve** suona secco/definitivo: "No." risulta tagliente. Non è
   un errore, ma cambia il tono — usalo con consapevolezza. *Perché:* in chat ogni invio separato
@@ -238,7 +238,7 @@ tutti*); definizioni ed esempi originali. `✓` = corretto, `✗` = da evitare.
   mimica* (segnalano il tono); gli **emoji** (😅👍❤️) tendono a *sostituire* parole o frasi. Nel
   testo digitato nessuno dei due è un errore e non vanno tolti; un emoji isolato può valere una
   frase (`👍` = d'accordo). Nel **semi-formale** (email di lavoro, LinkedIn) sono un segnale di
-  registro: valuta se è appropriato. Nel **controllato** sono fuori posto (`stile-naturale.md` §25).
+  registro: valuta se è appropriato. Nel **controllato** sono fuori posto (`stile-naturale` §25).
 - **Maiuscole espressive:** nel digitato lo `STAMPATELLO` vale enfasi/«grido» (*che BELLO!*), la
   maiuscola interna mette a fuoco una parola (`sono IO che…`). Non sono errori ortografici, ma
   segnali paralinguistici. Nel controllato rendi l'enfasi col corsivo o ristrutturando.
@@ -319,7 +319,7 @@ Usarli bene rende lo stile più naturale e preciso (l'AI tende a non sfruttarli)
   sbaglia.*
 - **Condizionale di dissociazione (giornalistico):** prende le distanze da una notizia non
   confermata. ✓ *Secondo fonti di stampa, il ministro **avrebbe firmato** il decreto.* È
-  precisione, non incertezza vaga — diverso dall'hedging eccessivo (`stile-naturale.md` §31).
+  precisione, non incertezza vaga — diverso dall'hedging eccessivo (`stile-naturale` §31).
 
 ## 15. Soggetto della subordinata implicita
 

@@ -2,8 +2,8 @@
 
 Riferimento *costruttivo* per tenere insieme un testo: come si lega una frase alla
 successiva (**coesione**), come tutto il testo resta una cosa sola (**coerenza**), e come
-si scelgono i **connettivi**. Complementa `retorica-efficacia.md` (che cura figure,
-*dispositio* e argomentazione) e `stile-naturale.md` §20 (che mette in guardia dai
+si scelgono i **connettivi**. Complementa `retorica-efficacia` (che cura figure,
+*dispositio* e argomentazione) e `stile-naturale` §20 (che mette in guardia dai
 connettori *sovrabbondanti*): qui la guida è positiva — usarli **bene**, non solo di meno.
 Distillato da B. Barattelli, *Scrivere bene*; L. Serianni, *Leggere, scrivere, argomentare*;
 F. Rigotti, *Il filo del pensiero*. Esempi originali.
@@ -53,7 +53,7 @@ Schema più scorrevole: ciò che è nuovo in una frase diventa il noto della suc
 ### 2b. Il gancio tra frasi
 Una frase si lega alla precedente con almeno uno di questi mezzi:
 - **ripresa lessicale:** ripeti una parola-chiave (o un iperonimo preciso: *la Sicilia →
-  l'isola*). La ripetizione del nome non è un male (vedi `stile-naturale.md` §11): è coesione.
+  l'isola*). La ripetizione del nome non è un male (vedi `stile-naturale` §11): è coesione.
 - **pronome o dimostrativo:** *questo, ciò, tale, lo, ne* — agganciano in modo esplicito.
 - **connettivo:** segnala la relazione logica (§3).
 
@@ -111,7 +111,7 @@ I connettivi rendono **esplicito** il rapporto logico tra le proposizioni. Scegl
 - ✗ *però* con valore di causa: «Non è venuto, **però** era malato.» → ✓ «…**perché** era malato.»
 - ✗ *quindi* con valore concessivo: «È bravo, **quindi** ha dei limiti.» → ✓ «È bravo, **ma** ha dei limiti.»
 - ✗ aprire ogni frase con *inoltre*: *inoltre* aggiunge, non salva un paragrafo che non sviluppa.
-- ✗ abusare di *tuttavia, nondimeno, altresì* in testi semplici: connettivi alti fuori registro creano attrito (vedi `stile-naturale.md` §20).
+- ✗ abusare di *tuttavia, nondimeno, altresì* in testi semplici: connettivi alti fuori registro creano attrito (vedi `stile-naturale` §20).
 
 > **Regola.** Ogni connettivo deve poter essere sostituito dalla sua parafrasi logica. Se non
 > sai quale relazione (causa? opposizione? conseguenza?) sta segnalando, lo stai usando a caso.
@@ -130,7 +130,7 @@ giustapponendo frasi che dovrebbero stare in rapporto di causa, conseguenza o co
 > **Guardia per la revisione:** l'esistenza e il tipo del nesso devono risultare dal testo o da
 > informazioni fornite dall'autore. La semplice vicinanza di due fatti non autorizza a trasformarli
 > in causa ed effetto, scopo o concessione. Se il rapporto è ambiguo, conserva la giustapposizione,
-> migliora soltanto i richiami lessicali oppure chiedi conferma (vedi `stile-naturale.md` §75).
+> migliora soltanto i richiami lessicali oppure chiedi conferma (vedi `stile-naturale` §75).
 
 ---
 
@@ -166,7 +166,7 @@ rendeva riconoscibile: non lo si poteva togliere senza disfare tutto (Goethe). �
 della **coerenza**. Il filo rosso di un testo è:
 - la **tesi centrale** (o la domanda che il testo porta fino in fondo);
 - il **punto di vista** (chi parla, da dove, con quale scopo);
-- il **tono** (coerente con il registro — vedi *aptum*, `retorica-efficacia.md` §1).
+- il **tono** (coerente con il registro — vedi *aptum*, `retorica-efficacia` §1).
 
 ✗ senza filo rosso: si capiscono le singole frasi, ma non *perché* stiano insieme; ogni
 sezione sembra di un altro autore.

@@ -1,7 +1,7 @@
 # Scrivere con efficacia — retorica applicata
 
-Riferimento *costruttivo*: non come evitare errori (vedi `punteggiatura.md`) né come
-togliere i segni dell'AI (vedi `stile-naturale.md`), ma come scrivere **bene**, in modo
+Riferimento *costruttivo*: non come evitare errori (vedi `punteggiatura`) né come
+togliere i segni dell'AI (vedi `stile-naturale`), ma come scrivere **bene**, in modo
 chiaro ed efficace. Distillato dalla tradizione retorica classica, sintetizzato da
 B. Mortara Garavelli, *Manuale di retorica* (Bompiani). Concetti e termini sono patrimonio
 classico; definizioni ed esempi sono originali.
@@ -38,9 +38,9 @@ L'*aptum* governa anche **quali norme tipografiche si applicano**. Distingui due
 
 - **Testo controllato** — editoria, documenti, saggistica, tesi, contenuti pubblicati:
   accenti corretti (*perché* con l'acuto), lineette spaziate, sentence case nei titoli.
-  Per le convenzioni facoltative, come le virgolette, segui la precedenza in SKILL.md:
+  Per le convenzioni facoltative, come le virgolette, segui la precedenza nella guida principale:
   richiesta esplicita, poi stile coerente dell'originale, infine preferenza predefinita.
-- **Testo non controllato** — web, social, chat, commenti, forum, email veloci, messaggi.
+- **Testo non controllato** — siti, social, chat, commenti, forum, email veloci, messaggi.
   Valgono le **convenzioni da tastiera**, accettate e *non* considerate errori:
   - virgolette **dritte** `" "` o **assenti** (i caporali « » non sono sulla tastiera);
   - accenti "da tastiera": `perche`, `e'`, `pero'`, se coerenti col registro scelto;
@@ -52,14 +52,14 @@ L'*aptum* governa anche **quali norme tipografiche si applicano**. Distingui due
 > impone un registro sbagliato. In quei testi le scelte da tastiera sono volute e umane —
 > lasciale. Correggi la tipografia editoriale **solo** se il testo è controllato o se l'utente
 > chiede esplicitamente quel livello di rifinitura. Nel dubbio, segui la **procedura di
-> decisione del registro** in SKILL.md (segnali espliciti → convenzioni del testo → genere;
+> decisione del registro** nella guida principale (segnali espliciti → convenzioni del testo → genere;
 > chiedi solo in contesto interattivo, quando la scelta cambia materialmente l'output; in
 > contesto non interattivo assumi il controllato senza normalizzazione tipografica invasiva,
 > dichiarando l'assunzione).
 
 **Tre varietà, non due (parlato / scritto / digitato).** Il "non controllato" è in realtà una
 varietà a sé — il **digitato** (*e-taliano*: chat, social, messaggistica) — con norme proprie, non
-un semplice "scritto sbagliato": punteggiatura espressiva (vedi `dubbi-e-errori.md` §10), maiuscole
+un semplice "scritto sbagliato": punteggiatura espressiva (vedi `dubbi-e-errori` §10), maiuscole
 enfatiche, emoji, frammenti. È una *scelta di varietà*, non sciatteria.
 - ⚠ **L'email formale è scritto controllato, non digitato.** L'errore tipico è scriverla con le
   abitudini della chat: ✗ *Salve!* a un professore → ✓ *Gentile Prof. Rossi,* (apertura con
@@ -74,7 +74,7 @@ tutti bassi (sms tra amici) = nessuna correzione tipografica.
 
 ### Puritas — correttezza
 Rispetto della norma grammaticale, lessicale e ortografica/tipografica.
-→ Per la punteggiatura e la tipografia vedi **`punteggiatura.md`**.
+→ Per la punteggiatura e la tipografia vedi **`punteggiatura`**.
 - Difetto = **barbarismo** (errore, forma scorretta); eccesso = **arcaismo**/purismo
   (lingua imbalsamata, parole morte per paura di sbagliare).
 
@@ -82,7 +82,7 @@ Rispetto della norma grammaticale, lessicale e ortografica/tipografica.
 Il testo dev'essere **comprensibile** senza sforzo. È la virtù che l'italiano AI tradisce
 più spesso, sotto la maschera della complessità.
 - **In pratica:** una proposizione = un'idea; soggetto vicino al verbo; periodi non troppo
-  lunghi (vedi `stile-naturale.md` §19); termini concreti al posto di astratti in catena
+  lunghi (vedi `stile-naturale` §19); termini concreti al posto di astratti in catena
   (§16). La chiarezza non è povertà: è il lettore che capisce alla prima lettura.
 - Vizi: l'**oscurità** (difetto) e la **prolissità** che annega il senso (eccesso).
 
@@ -91,7 +91,7 @@ La bellezza formale: figure, ritmo, scelta delle parole. È la virtù **meno nec
 quella che fa "fare presa". Va dosata.
 - Difetto = ***oratio inornata***, prosa grigia e piatta.
 - Eccesso = ***mala affectatio***, l'ornamento gratuito e sovrabbondante — **è esattamente
-  lo slop dell'AI** (perifrasi, triadi, aggettivi pomposi, gerundite). Vedi `stile-naturale.md`.
+  lo slop dell'AI** (perifrasi, triadi, aggettivi pomposi, gerundite). Vedi `stile-naturale`.
 - **In pratica:** usa una figura quando *aggiunge* (chiarezza, forza, memorabilità), non per
   decorare. Una metafora giusta vale dieci aggettivi.
 
@@ -121,7 +121,7 @@ L'*aptum* impone di scegliere lo stile in base allo **scopo**. Tre scopi, tre st
 
 ### 2a. Preset di registro per genere (punti di partenza, non gabbie)
 
-Il registro è un fascio di scelte che si muovono **insieme** (vedi `stile-naturale.md` →
+Il registro è un fascio di scelte che si muovono **insieme** (vedi `stile-naturale` →
 «Calibrazione voce»). Le schede fissano il punto di partenza per genere; **il campione
 dell'autore, quando c'è, vince sempre sul preset.** Le prime due derivano da un corpus
 misurato (v2.9.0); le altre sono tarature editoriali dichiarate, non misurate.
@@ -135,7 +135,7 @@ misurato (v2.9.0); le altre sono tarature editoriali dichiarate, non misurate.
   a reggere le subordinate. Trappole: astratti in catena, citazioni in fila senza discorso.
 - **Giornalismo / articolo** — l'attacco dà il fatto (chi/cosa/quando) nelle prime due
   righe; periodi 15-25 parole; una citazione *funzionale* per snodo; «disse» invisibile.
-  Trappole: plastismi e cliché giornalistici (`cliche-e-parole-alla-moda.md` §5-6),
+  Trappole: plastismi e cliché giornalistici (`cliche-e-parole-alla-moda` §5-6),
   condizionale di dissociazione a raffica.
 - **Copy / social** — seconda persona o impersonale caldo; frasi brevi ma non a corsa
   uniforme; un dato concreto batte tre aggettivi; chiusura su un fatto o un'azione, mai
@@ -146,8 +146,8 @@ misurato (v2.9.0); le altre sono tarature editoriali dichiarate, non misurate.
   preventive.
 - **Tesi / accademico** — impersonale o *noi* di lavoro, coerente; subordinazione esplicita
   e controllata; termini tecnici definiti alla prima occorrenza; metadiscorso con misura
-  (§6b). Trappole: i tic della Parte I di `stile-naturale.md` (§58-65), pseudo-precisione.
-- **Narrativa breve** — la voce del narratore comanda su ogni norma (vedi `narrativa.md`);
+  (§6b). Trappole: i tic della Parte I di `stile-naturale` (§58-65), pseudo-precisione.
+- **Narrativa breve** — la voce del narratore comanda su ogni norma (vedi `narrativa`);
   ritmo variato per scena; dettaglio carico, non catalogo; dialogo con sottotesto.
   Trappole: aggettivo valutativo anteposto, correre a spiegare.
 - **Discorso / testo per l'ascolto** *(non misurato; da Gadda, norme radiofoniche — vedi §4)* —
@@ -163,7 +163,7 @@ misurato (v2.9.0); le altre sono tarature editoriali dichiarate, non misurate.
 ## 3. Repertorio essenziale di figure
 
 Le figure utili a chi scrive, con definizione breve, esempio e — dove serve — l'avvertenza
-**⚠ AI** quando l'AI ne abusa (rimanda a `stile-naturale.md`).
+**⚠ AI** quando l'AI ne abusa (rimanda a `stile-naturale`).
 
 ### 3a. Tropi (slittamenti di significato)
 - **Metafora** — trasferimento per somiglianza: «un *mare* di guai». La figura regina: una
@@ -175,7 +175,7 @@ Le figure utili a chi scrive, con definizione breve, esempio e — dove serve �
 - **Antonomasia** — il nome proprio per una qualità o viceversa: «un *Mecenate*», «il *Poeta*»
   (= Dante).
 - **Perifrasi** — dire con un giro ciò che avrebbe un nome solo: «il *re della foresta*».
-  ⚠ Spesso è solo evitamento della parola diretta (vedi `stile-naturale.md` §8, §30).
+  ⚠ Spesso è solo evitamento della parola diretta (vedi `stile-naturale` §8, §30).
 - **Litote** — affermare negando il contrario: «non *è male*» (= è buono). Attenua o sfuma.
 - **Iperbole** — esagerazione: «*te l'ho detto mille volte*».
 - **Ironia** — dire il contrario di ciò che si pensa, con segnale di distanza.
@@ -193,7 +193,7 @@ Le figure utili a chi scrive, con definizione breve, esempio e — dove serve �
   = scala discendente (spesso per effetto comico/deflattivo).
 - **Chiasmo** — incrocio simmetrico ABBA: «*mangiare per vivere*, non *vivere per mangiare*».
 - **Parallelismo** — strutture sintattiche speculari. Dà ritmo. ⚠ Attento al *parallelismo
-  negativo* «non solo… ma anche», tic AI (`stile-naturale.md` §9).
+  negativo* «non solo… ma anche», tic AI (`stile-naturale` §9).
 - **Asindeto** — coordinazione senza congiunzioni: «venni, vidi, vinsi». Accelera.
   **Polisindeto** — congiunzioni ripetute: «e… e… e…». Rallenta, solennizza.
 - **Ellissi** — omissione di elementi sottintesi: «(Io) a casa, tu al lavoro».
@@ -204,7 +204,7 @@ Le figure utili a chi scrive, con definizione breve, esempio e — dove serve �
 - **Endiadi** — un concetto espresso con due termini coordinati: «con *forza e decisione*».
   ⚠ Spesso è ridondanza (= la triade/coppia di riempimento).
 - **Enumerazione / accumulazione** — serie di elementi. ⚠ L'**accumulazione caotica** e la
-  **triade** (regola del tre) sono abusate dall'AI (`stile-naturale.md` §10).
+  **triade** (regola del tre) sono abusate dall'AI (`stile-naturale` §10).
 
 ### 3c. Figure di pensiero (operano sul senso, non sulle parole)
 - **Antitesi** — accostamento di opposti: «*pochi* ma *buoni*». Non solo figura: è un **principio
@@ -228,7 +228,7 @@ Le figure utili a chi scrive, con definizione breve, esempio e — dove serve �
 - **Reticenza / aposiopesi** — interrompere lasciando intuire: «Se solo avessi…».
 - **Dubitatio** — fingere incertezza su come dire (cattura il lettore).
 - **Concessione** — ammettere un punto avversario per poi ribattere: «Sarà anche vero, però…».
-- **Esclamazione** — moto affettivo. ⚠ Con parsimonia (`punteggiatura.md` → esclamativo).
+- **Esclamazione** — moto affettivo. ⚠ Con parsimonia (`punteggiatura` → esclamativo).
 - **Allegoria** — metafora continuata, un secondo senso che corre sotto il testo.
 - **Allusione** — rimando implicito a un fatto/testo noto, senza nominarlo.
 
@@ -253,7 +253,7 @@ della prosa.
 - **Ordine delle parole:** l'italiano ha ordine flessibile. Sposta in **prima** o **ultima**
   posizione ciò che vuoi mettere in rilievo (le posizioni forti). «*Questo* non lo accetto»
   ≠ «Non accetto questo».
-- **Ritmo:** alterna periodi brevi e lunghi (vedi `stile-naturale.md` → "Dare voce"). Una
+- **Ritmo:** alterna periodi brevi e lunghi (vedi `stile-naturale` → "Dare voce"). Una
   frase corta dopo alcune lunghe colpisce. La monotonia ritmica è il segno dell'algoritmo.
 - **Cadenza finale (clausola):** chiudi frasi e paragrafi su parole piene, non in dissolvenza.
   Le posizioni finali restano in mente.
@@ -289,12 +289,12 @@ Utili per testi persuasivi, saggistici, di opinione.
 - **Esempio** — dal particolare al particolare, o induzione da casi.
 - **Analogia / similitudine** — «come X sta a Y, così…».
 - **Autorità** — appoggiarsi a una fonte autorevole (⚠ con fonte vera e citata, vedi
-  `stile-naturale.md` §5: niente autorità vaghe).
+  `stile-naturale` §5: niente autorità vaghe).
 - **A fortiori** — «se vale nel caso difficile, a maggior ragione in quello facile».
 - **A contrario** — argomentare dal caso opposto.
 
 > ⚠ **Luoghi comuni.** Il *tópos* logoro (la frase fatta, l'ovvietà spacciata per saggezza) è
-> il rovescio del *tópos* argomentativo. L'AI ne è piena (`stile-naturale.md` §1, §32, §34).
+> il rovescio del *tópos* argomentativo. L'AI ne è piena (`stile-naturale` §1, §32, §34).
 > Un argomento è forte quando il luogo è *applicato* a un caso concreto, non enunciato in
 > astratto.
 
@@ -311,7 +311,7 @@ ogni testo di una certa estensione (saggio, tesi, relazione, articolo).
   preamboli grigi che ripetono ciò che il lettore già sa.
 - Evita gli **avvii morti:** la definizione da vocabolario (*«Secondo lo Zingarelli, X
   significa…»*), la biografia piatta (*«Nacque a … nel … da famiglia …»*), il "riscaldamento"
-  che ripete il titolo (`stile-naturale.md` §36).
+  che ripete il titolo (`stile-naturale` §36).
 - Ma niente **avvii da romanzo** in un saggio (*«Bang bang. E quei due colpi…»*): cerca la via
   di mezzo, una prospettiva netta o un dato forte. Scegliere *da dove* partire (l'esilio di
   Dante, non la data di nascita) è già metà del lavoro.
@@ -343,7 +343,7 @@ ogni testo di una certa estensione (saggio, tesi, relazione, articolo).
   sobrio** (*«In conclusione, le prove non bastano…»*) o una **domanda** che lascia pensare.
 - ⚠ **Mai "lanciare messaggi".** Le chiusure edificanti sono il tell peggiore: *«…ma sono certo
   che l'Uomo saprà trovare una soluzione», «…un'opera ancora attuale, perché ci insegna molto»*.
-  Coincidono con le conclusioni generiche positive (`stile-naturale.md` §32). Se non hai una
+  Coincidono con le conclusioni generiche positive (`stile-naturale` §32). Se non hai una
   chiusura migliore, **finisci prima**.
 - **Due chiuse che funzionano:** un'**affermazione paradossale** che lega fatti lontani
   (*«Dall'unità dell'Europa dipende il futuro della Libia»*) — una deduzione a sorpresa, non
@@ -353,7 +353,7 @@ ogni testo di una certa estensione (saggio, tesi, relazione, articolo).
 ### 6d. La voce e l'*ethos*
 - **Io / noi:** nel testo **oggettivo** (manuale, voce d'enciclopedia, cronaca) tieni l'io fuori;
   nel **saggio, reportage, opinione** l'io può e deve affiorare — è lì che nasce la voce (vedi
-  `stile-naturale.md` → "Dare voce").
+  `stile-naturale` → "Dare voce").
 - **Spersonalizzare è una scelta, non un default.** Il *si* impersonale e il passivo dànno
   oggettività (testi tecnici/istituzionali); *bisogna/occorre* dànno l'obbligo neutro
   (istruzioni); il *noi* inclusivo crea alleanza (saggio, persuasione); l'*io* esplicito si prende
@@ -369,7 +369,7 @@ ogni testo di una certa estensione (saggio, tesi, relazione, articolo).
 > solenne per dire poco, pathos al posto degli argomenti, paroloni per nascondere il vuoto.
 > Regola pratica: **tieniti un'ottava sotto** — sobrietà, asciuttezza, *understatement*, e quando
 > puoi un filo d'ironia e autoironia. (L'eccesso opposto, il pathos kitsch, è in
-> `stile-naturale.md` §41.)
+> `stile-naturale` §41.)
 
 ---
 
@@ -397,7 +397,7 @@ materiale per convincere.
 - **Verosimiglianza scambiata per verità:** una tesi coerente con gli umori del momento, o
   sostenuta da un'autorità, non è per ciò vera. L'autorevolezza non sostituisce la prova.
 - **Falsa modestia / metadiscorso superfluo:** *«nella mia umile opinione», «per così dire»* — di'
-  la cosa (vedi `cliche-e-parole-alla-moda.md` §2 e `stile-naturale.md` §43).
+  la cosa (vedi `cliche-e-parole-alla-moda` §2 e `stile-naturale` §43).
 
 ### 7a. L'esame critico di una tesi (red-team)
 
@@ -421,7 +421,7 @@ non aspettato. Cinque mosse, in ordine:
    come concessiva (§6b); se no, l'anello va rinforzato o lasciato cadere.
 5. **Verdetto utile.** Nomina **l'anello più debole** e una via per rinforzarlo (un dato da
    procurare, una qualificazione, una concessiva). Le obiezioni restano **logiche**: non
-   inventare studi o numeri contrari (guardia sui fatti in SKILL.md); e la tesi resta
+   inventare studi o numeri contrari (guardia sui fatti nella guida principale); e la tesi resta
    dell'autore — il red-team la mette alla prova, non la sostituisce.
 
 ## 8. Riassumere — condensare senza tradire
@@ -446,7 +446,7 @@ competenza inversa allo slop, che gonfia tutto allo stesso peso.
 ## 9. Discorso riferito (diretto → indiretto)
 
 Passare dal discorso diretto all'indiretto richiede tre adeguamenti coordinati: **tempi** (secondo
-la *consecutio*, vedi `dubbi-e-errori.md` §11), **deittici**, **pronomi**.
+la *consecutio*, vedi `dubbi-e-errori` §11), **deittici**, **pronomi**.
 - *«Verrò domani»* → *Disse che **sarebbe venuto** il giorno dopo* (futuro → condizionale composto;
   *domani* → *il giorno dopo*).
 - *«Sono stanco»* → *Disse **che era** stanco*. *«Esci!»* → *Gli disse **di uscire**.*
@@ -463,4 +463,4 @@ Scrivere bene = **aptum** (scegli scopo e registro) → **puritas** (corretto) �
 E **disponi** bene il testo (*dispositio*): entra subito, articola, chiudi senza enfasi.
 Le figure e i *tópoi* sono strumenti al servizio di queste virtù, non fini in sé.
 Per **argomentare** seleziona e gerarchizza (§7), per **riassumere** gerarchizza ancora (§8); e per
-tenere insieme il tutto — il *filo* tra frasi e capoversi — vedi `coesione-e-connettivi.md`.
+tenere insieme il tutto — il *filo* tra frasi e capoversi — vedi `coesione-e-connettivi`.

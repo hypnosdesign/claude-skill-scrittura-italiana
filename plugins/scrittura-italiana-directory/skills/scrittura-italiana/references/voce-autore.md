@@ -2,7 +2,7 @@
 
 Apri questa guida quando l'utente chiede una scheda di voce da riutilizzare o fornisce
 più campioni per una riscrittura. Per un singolo adattamento breve bastano le dimensioni
-in «Dare voce» di `references/stile-naturale.md`. La scheda serve a scegliere interventi
+in «Dare voce» di `references/stile-naturale`. La scheda serve a scegliere interventi
 coerenti con un autore in un contesto preciso; il contenuto del nuovo testo viene dal
 suo brief, non dai fatti raccontati nei campioni.
 
@@ -67,7 +67,7 @@ un'alternanza di frasi brevi e lunghe.
 Le preferenze richieste valgono per il nuovo lavoro e non cambiano retroattivamente
 la descrizione dei campioni. In proofread correggi solo gli errori autorizzati;
 una scheda di voce non amplia il livello d'intervento. Le licenze narrative e le
-convenzioni valide seguono la guardia di registro in `SKILL.md`.
+convenzioni valide seguono la guardia di registro nella guida principale.
 
 Prima di consegnare controlla due aspetti separatamente: il testo conserva i fatti,
 le condizioni e la modalità del brief? Le scelte di persona, ritmo e lessico sono

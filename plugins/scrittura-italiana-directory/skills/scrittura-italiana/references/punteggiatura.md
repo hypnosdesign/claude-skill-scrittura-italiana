@@ -33,10 +33,10 @@ richiami di nota; maiuscole e minuscole; abbreviazioni e sigle.
 - **Coerenza interna:** ogni convenzione facoltativa (tipo di virgolette, trattino
   sì/no…) si sceglie una volta e si mantiene in tutto il testo.
 - **⚠ Registro (aptum):** queste norme valgono per il **testo controllato** (editoria,
-  documenti, pubblicazioni). Nel **testo non controllato** (web, social, chat, commenti)
+  documenti, pubblicazioni). Nel **testo non controllato** (siti, social, chat, commenti)
   valgono le convenzioni da tastiera — virgolette dritte o assenti, accenti "da tastiera"
   (*perche*, *e'*), niente lineette lunghe — che **non sono errori e non vanno corrette**.
-  Vedi `retorica-efficacia.md` §1 → "livello di controllo del testo".
+  Vedi `retorica-efficacia` §1 → "livello di controllo del testo".
 
 ---
 
@@ -171,7 +171,7 @@ al loro posto è più vago, non più raffinato.
 **Non solo sintassi: anche tono.** Tra virgola e *;* può decidere il ritmo che vuoi.
 *Mi hai già irritato abbastanza, perciò smettila*: la virgola mima la concitazione, buona in
 un dialogo. *…abbastanza; perciò smettila*: distanzia e pesa, buona nella narrazione e nella
-prosa argomentativa. Vedi `narrativa.md` (ritmo) e `retorica-efficacia.md` §1 (registro).
+prosa argomentativa. Vedi `narrativa` (ritmo) e `retorica-efficacia` §1 (registro).
 
 **Esempio**
 `Il razzismo non può che produrre mali: l'equivoco della razza pura; la volontà di
@@ -242,7 +242,7 @@ fondamento (l'altra è la virgola davanti alle congiunzioni, vedi «Virgola»).
   sintatticamente coeso maschera la subordinazione e ostacola la lettura. Dove serve
   chiarezza, esplicita l'ipotassi con virgola / punto e virgola / due punti. Il vizio
   sistemico che ne nasce — la corsa di frasi brevi giustapposte — sta in
-  `stile-naturale.md` §19.
+  `stile-naturale` §19.
 
 ---
 
@@ -296,14 +296,14 @@ possono legittimamente avere delimitatori diversi. Non normalizzare stringhe di 
 
 - **Caporali / basse / "francesi" *« »*:** una convenzione del testo editoriale per
   citazioni e discorso diretto, non una forma obbligatoria.
-- **Alte / doppie / "inglesi" *" "*:** comuni nel web, giornali, testi digitali — e la
+- **Alte / doppie / "inglesi" *" "*:** comuni sui siti, giornali, testi digitali — e la
   scelta giusta nel **testo non controllato** (non essendo i caporali sulla tastiera).
   Nella forma curva *“ ”* sono anche uno stile d'editoria diffuso: se il testo le usa
   **uniformi**, è una scelta di collana, non un errore da convertire.
 - **Apici / semplici *' '*:** per citazioni dentro citazioni o per i significati.
 
-> ⚠ Nel web/social/chat non pretendere i caporali: le virgolette dritte (o l'assenza di
-> virgolette) sono la norma da tastiera, non un errore. Vedi `retorica-efficacia.md` §1.
+> ⚠ Nel siti/social/chat non pretendere i caporali: le virgolette dritte (o l'assenza di
+> virgolette) sono la norma da tastiera, non un errore. Vedi `retorica-efficacia` §1.
 
 **Regole**
 
@@ -366,7 +366,7 @@ scelta editoriale: vedi «livello di controllo»); si uniforma solo il misto.
 
 > ⚠️ **In italiano la lineetta lunga è rara.** La tipografia italiana si appoggia su
 > virgole, due punti, parentesi tonde, punto e virgola. Un testo con molte *—* è quasi
-> sempre tradotto dall'inglese o generato da AI: vedi `stile-naturale.md` §21.
+> sempre tradotto dall'inglese o generato da AI: vedi `stile-naturale` §21.
 
 **Scelta tra parentesi / lineette / virgole per gli incisi:** in un periodo già pieno di
 virgole, usa parentesi o lineette. Le **parentesi tonde** marcano l'estraneità in modo
@@ -426,7 +426,7 @@ in linguistica descrittiva costrutto **agrammaticale** (*\*un bello libro*).
 - **Coerenza:** usa una convenzione per la prosa; i caratteri in codice e dati letterali
   non seguono le normalizzazioni tipografiche.
 - ⚠ **Mai l'apostrofo al posto dell'accento** nel testo controllato: ✗ *E' tardi*,
-  *perche'* → ✓ *È tardi*, *perché* (vedi `dubbi-e-errori.md` §1; nel digitato la forma da
+  *perche'* → ✓ *È tardi*, *perché* (vedi `dubbi-e-errori` §1; nel digitato la forma da
   tastiera è tollerata).
 
 ---
@@ -447,7 +447,7 @@ in linguistica descrittiva costrutto **agrammaticale** (*\*un bello libro*).
 - **Intervalli:** trattino breve senza spazi: *pp. 15-18*, *2019-2024* (vedi «Lineette e
   trattini»).
 - **Falsa precisione:** non riportare più decimali di quanti la misura regga (vedi
-  `spiegare-con-chiarezza.md` §4).
+  `spiegare-con-chiarezza` §4).
 
 ---
 
@@ -490,7 +490,7 @@ Regole comuni: struttura **parallela** fra le voci (tutte sintagmi o tutte frasi
 rette dallo stesso attacco: non mescolare); numeri solo se ordine o conteggio contano,
 altrimenti punti elenco; la coerenza vale per l'intero documento, non per il singolo
 elenco. ⚠ Per l'elenco come *scelta di scrittura* (quando è legittimo, quando è slop da
-chatbot) vedi `stile-naturale.md` §67.
+chatbot) vedi `stile-naturale` §67.
 
 ---
 
@@ -525,11 +525,11 @@ chatbot) vedi `stile-naturale.md` §67.
 
 **Oscillanti** (scegli e mantieni la coerenza): abitanti al plurale (*gli italiani / gli Italiani*),
 cariche di rilievo (*il Re / il re*). Maiuscola di riguardo *La, Le* nelle lettere formali: vedi
-`dubbi-e-errori.md` §23.
+`dubbi-e-errori` §23.
 
 > ⚠ **Tic da calco inglese / da AI:** ✗ *ogni Lunedì, nel mese di Gennaio, Direttore Generale*,
 > titoli in *Title Case* → ✓ *ogni lunedì, gennaio, direttore generale*, titoli in **sentence case**
-> (solo prima parola e nomi propri). Vedi `stile-naturale.md` §24.
+> (solo prima parola e nomi propri). Vedi `stile-naturale` §24.
 
 ## IL PUNTO NELLE ABBREVIAZIONI E SIGLE
 

@@ -28,7 +28,7 @@ marketplaceFiles.set(voiceScript, voiceTool)
 
 const directoryFiles = new Map(common)
 const directoryManifest = JSON.parse(readFileSync(join(marketplacePlugin, manifest), 'utf8'))
-directoryManifest.version = '2.21.3'
+directoryManifest.version = '2.21.4'
 directoryManifest.privacyPolicyUrl = `${directoryManifest.repository}/blob/main/PRIVACY.md`
 directoryManifest.supportUrl = `${directoryManifest.repository}/issues`
 directoryManifest.documentationUrl = directoryManifest.homepage
@@ -63,6 +63,8 @@ directoryFiles.set(voiceGuide, Buffer.from(voiceText.slice(0, measurementStart) 
 // Nella variante Directory i collegamenti alle fonti sono nel README.
 const citationLink = /\[([^\]\n]+)\]\(https:\/\/(?:accademiadellacrusca\.it|en\.wikipedia\.org)\/[^\s)]+\)/g
 const punctuationGuide = join(skill, 'references', 'punteggiatura.md')
+const referenceNames = references.map(path => path.slice('references/'.length, -'.md'.length))
+const referenceName = new RegExp(`\\b(${referenceNames.join('|')})\\.md\\b`, 'g')
 for (const path of skillFiles.map(file => join(skill, file))) {
   const editorialText = directoryFiles.get(path).toString('utf8')
     .replace(citationLink, '$1')
@@ -73,7 +75,29 @@ for (const path of skillFiles.map(file => join(skill, file))) {
       if (path !== punctuationGuide && !example.endsWith('!')) return span
       return `*${example.trim().replaceAll('*', '\\*')}*`
     })
-  directoryFiles.set(path, Buffer.from(editorialText))
+  directoryFiles.set(path, Buffer.from(directoryWording(editorialText)))
+}
+
+// Lo scanner della Directory legge «nome.md» come un indirizzo web (.md è un dominio):
+// la variante cita i riferimenti per nome, senza estensione, ed evita «URL» e «web».
+function directoryWording(text) {
+  return text
+    .replace('## Instradamento — il contratto di lettura minima\n\n',
+      '## Instradamento — il contratto di lettura minima\n\n'
+      + 'I riferimenti sono file Markdown nella cartella `references`; qui sono citati per\n'
+      + 'nome, senza estensione.\n\n')
+    .replace(/(\b(?:di|in|e) )?`?SKILL\.md`?/g, (_, before = '') => ({
+      'di ': 'della guida principale',
+      'in ': 'nella guida principale',
+      'e ': 'e la guida principale',
+    })[before] ?? 'guida principale')
+    .replace(referenceName, '$1')
+    .replace('percorsi, URL e dati', 'percorsi, indirizzi e dati')
+    .replace(/\bweb\/social\/chat\b/g, 'siti/social/chat')
+    .replace(/\(web, social,/g, '(siti, social,')
+    .replace('— web, social,', '— siti, social,')
+    .replace('comuni nel web,', 'comuni sui siti,')
+    .replace('Copy/web:', 'Copy e testi per i siti:')
 }
 
 syncPlugin(marketplacePlugin, marketplaceFiles, [manifest])

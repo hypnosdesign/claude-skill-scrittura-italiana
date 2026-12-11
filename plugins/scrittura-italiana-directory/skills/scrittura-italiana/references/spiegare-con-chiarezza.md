@@ -2,7 +2,7 @@
 
 Riferimento per chi scrive, corregge o genera **testi esplicativi**: documentazione tecnica,
 articoli divulgativi, schede didattiche, tutorial, testi scientifici per non specialisti.
-Complementa `retorica-efficacia.md` (perspicuitas) e `stile-naturale.md` (anti-slop): qui il
+Complementa `retorica-efficacia` (perspicuitas) e `stile-naturale` (anti-slop): qui il
 fuoco è *spiegare bene una cosa difficile*. Distillato da D. Gouthier, *Scrivere di scienza*
 (Codice, 2019); esempi originali.
 
@@ -47,7 +47,7 @@ meno efficacia, e viceversa**. Non si possono avere entrambi al massimo.
 > semplificazioni («per semplicità qui ignoriamo X») è più onesto che finto rigore.
 
 ⚠ Il testo AI tende a *sembrare* rigoroso (hedging e avverbi di incertezza a raffica) senza
-esserlo, e a non essere efficace: il peggio dei due estremi (vedi `stile-naturale.md` §31).
+esserlo, e a non essere efficace: il peggio dei due estremi (vedi `stile-naturale` §31).
 
 ---
 
@@ -121,7 +121,7 @@ breve apposizione.
 
 Una buona metafora porta il lettore da A a B; una metafora non governata lo porta da A a C
 senza che né lui né tu ve ne accorgiate. (Diversa dalla metafora *morta*, che non fa danni
-perché nessuno la visualizza più: vedi `cliche-e-parole-alla-moda.md` §5.)
+perché nessuno la visualizza più: vedi `cliche-e-parole-alla-moda` §5.)
 
 > **Regola.** Dopo un'analogia esplicativa, **chiudi lo scarto**: mostra dove la somiglianza si
 > ferma.
@@ -147,7 +147,7 @@ a quella dell'autore. La metafora giusta non è la prima che ti viene in mente.
 - **Ridondanza utile.** Nel testo esplicativo una certa ridondanza è *funzionale*: spiegare lo
   stesso punto con parole diverse, poi con un esempio, poi con un'immagine — ogni passaggio
   recupera chi non aveva capito il precedente. Diversa dalla ridondanza burocratica (tre
-  sinonimi al posto di uno: vedi `stile-naturale.md` §10–11), che ripete senza aggiungere.
+  sinonimi al posto di uno: vedi `stile-naturale` §10–11), che ripete senza aggiungere.
 
 ---
 
@@ -169,7 +169,7 @@ cura del cancro.*
 ✓ *Un gruppo dell'Università di X ha individuato una proteina che nei topi riduce di un terzo la
 crescita di alcuni tumori. I test sull'uomo, se arriveranno, sono lontani anni.*
 
-(Vedi anche `cliche-e-parole-alla-moda.md` → cliché del discorso scientifico.)
+(Vedi anche `cliche-e-parole-alla-moda` → cliché del discorso scientifico.)
 
 ---
 
@@ -189,7 +189,7 @@ Floridi). Non sono ornamenti: sono il modo in cui l'astratto resta camminabile.
   lettore nella condizione di porsela con te: *«È possibile che tutto ciò sia inevitabile? Che
   non se ne potesse fare a meno?»*. Struttura il ragionamento per problemi, non per
   affermazioni: usala per **aprire**, poi rispondi. ⚠ Da non confondere con la domanda
-  retorica-amo pubblicitaria (*«Stanchi di…?»*), che è un tic: vedi `stile-naturale.md`,
+  retorica-amo pubblicitaria (*«Stanchi di…?»*), che è un tic: vedi `stile-naturale`,
   pattern 46. La differenza: la domanda-motore *fa avanzare il contenuto*, l'amo no.
 
 - **I segnavia.** Brevi segnali di percorso che dicono al lettore dove si trova e dove si va:
@@ -201,7 +201,7 @@ Floridi). Non sono ornamenti: sono il modo in cui l'astratto resta camminabile.
 > **Tono.** Nei tre autori, **quasi zero punti esclamativi**: l'enfasi viene dal ritmo
 > (un periodo breve e secco dopo uno lungo) e dall'understatement, non dal *!*. La meraviglia
 > si mostra, non si dichiara (→ §8 anti-hype). Per la *voce* — opinione, prima persona,
-> ironia — vedi `stile-naturale.md` → «Dare voce».
+> ironia — vedi `stile-naturale` → «Dare voce».
 
 ---
 

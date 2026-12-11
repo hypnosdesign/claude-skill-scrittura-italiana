@@ -2,7 +2,7 @@
 
 Riferimento per far suonare un testo italiano **naturale, umano, con una voce**.
 Adattato dalla guida "Signs of AI writing" (WikiProject AI Cleanup), riscritta per
-l'italiano. Complementare a `punteggiatura.md`: lì la *correttezza*, qui la *naturalezza*.
+l'italiano. Complementare a `punteggiatura`: lì la *correttezza*, qui la *naturalezza*.
 
 **In revisione, ogni esempio è subordinato alla conservazione.** Puoi rendere espliciti
 solo dettagli e relazioni disponibili nel testo o nel brief. Le indicazioni di taglio
@@ -85,11 +85,11 @@ prima di replicarlo, lungo dimensioni concrete:
 - **punteggiatura di pensiero** — il *mix* personale di due punti (introdurre, spiegare),
   punto e virgola (concatenare), trattino (incidere);
 - **glossa del tecnico** — se e come scioglie i termini specialistici (vedi
-  `spiegare-con-chiarezza.md` §9);
+  `spiegare-con-chiarezza` §9);
 - **livello lessicale, tic ricorrenti, uso di tu/Lei.**
 
 **Replica quella voce**, non limitarti a togliere i tic.
-Per una scheda riutilizzabile o più campioni, apri `references/voce-autore.md`:
+Per una scheda riutilizzabile o più campioni, apri `references/voce-autore`:
 le osservazioni richiedono riscontri, i conteggi un metodo dichiarato. Mantieni separate
 abitudini osservate e preferenze richieste; le misure facoltative non impongono un ritmo.
 Se la richiesta è di riscrivere nella voce di un campione in prima persona,
@@ -103,7 +103,7 @@ fatti. La guardia contro l'io decorativo non annulla questo adattamento richiest
 > **trattato ad alta astrazione** ha periodi lunghi (~30 e oltre), pochissime frasi brevi,
 > niente domande, impersonale, punto e virgola fittissimo a reggere le subordinate. Nessuno
 > dei due è "giusto" in sé: scegli il punto del fascio che serve a *scopo e lettore* — è
-> l'*aptum* (vedi `retorica-efficacia.md`). Spostare un testo da un registro all'altro vuol
+> l'*aptum* (vedi `retorica-efficacia`). Spostare un testo da un registro all'altro vuol
 > dire muovere queste leve **insieme**, non solo cambiare qualche parola.
 
 **Autorità = impegno, non tono.** «Se non rendi quel che scrivi al meglio delle tue possibilità, che
@@ -122,7 +122,7 @@ un'impronta indelebile, profondamente radicato, patrimonio inestimabile.* → Go
 l'importanza di qualunque cosa. Di' cosa è successo, in concreto. **Hype della scoperta**
 (scienza, tech, medicina, startup): *rivoluzionario, epocale, senza precedenti, cambierà tutto,
 svolta storica, cura definitiva, potrebbe un giorno risolvere…* → descrivi cosa è stato fatto, da
-chi, con quale margine; non cosa potrebbe essere un giorno (vedi `spiegare-con-chiarezza.md` §8).
+chi, con quale margine; non cosa potrebbe essere un giorno (vedi `spiegare-con-chiarezza` §8).
 
 **2. Rilievo mediatico esagerato.** *ampia copertura mediatica, citata in numerose testate,
 solida presenza sui social, voce autorevole del settore.* → Un fatto datato e specifico
@@ -139,7 +139,7 @@ incantevole, pittoresco, gioiello, perla, scrigno.* → Vedi §33.
 **5. Attribuzioni vaghe.** *osservatori del settore, secondo molti studiosi, gli esperti
 ritengono, fonti autorevoli, si dice/si ritiene* (senza soggetto). → Segnala l'attribuzione
 da precisare. In revisione non inventare la fonte e non eliminare l'affermazione senza
-autorizzazione; applica la guardia fattuale di SKILL.md.
+autorizzazione; applica la guardia fattuale della guida principale.
 
 **6. Sezioni "Sfide e prospettive future".** *Nonostante alcune sfide… Nonostante le
 difficoltà… il futuro appare…* → Chiusura formulaica con apertura ottimistica vuota.
@@ -154,7 +154,7 @@ Sostituisci con un fatto concreto.
 > sintassi anche quando scrive in italiano. Riconoscere il cluster aiuta a stanarli — il
 > passivo a raffica e il **pronome soggetto ridondante** (§13), la **gerundite** (§14),
 > l'aggettivo valutativo anteposto (§15), la **corsa di frasi brevi paratattiche** (§19),
-> più le maiuscole all'inglese / *title case* (`punteggiatura.md`, «Maiuscole e minuscole»).
+> più le maiuscole all'inglese / *title case* (`punteggiatura`, «Maiuscole e minuscole»).
 > La spia comune:
 > una costruzione *grammaticalmente possibile* in italiano ma che un nativo non sceglierebbe,
 > perché suona "tradotta".
@@ -170,7 +170,7 @@ Sostituisci con un fatto concreto.
 >   (segnalali a parte, non correggerli in silenzio);
 > - **traduci il registro, non solo le parole** (aptum): un'email informale inglese diventa
 >   un'email informale italiana, non una lettera formale; i tecnicismi seguono l'uso del
->   dominio di arrivo (`spiegare-con-chiarezza.md` §5);
+>   dominio di arrivo (`spiegare-con-chiarezza` §5);
 > - **sciogli la sintassi, non ricalcarla:** l'ordine naturale dell'italiano (soggetto
 >   implicito, aggettivo dopo il nome, subordinate esplicite dove l'inglese giustappone)
 >   viene prima della corrispondenza riga-per-riga.
@@ -368,7 +368,7 @@ generalmente, essenzialmente, indubbiamente.* → **Regola:** prova a togliere o
 in *-mente*; se la frase regge senza, è meglio. **Gli intensificatori** (*estremamente,
 assolutamente, incredibilmente, straordinariamente*) non potenziano: sottraggono. *Una mattina
 estremamente gelida* fa meno freddo di *una mattina gelida*; *sono assolutamente deciso* insinua
-già un dubbio. (Sul meccanismo vedi `revisione-e-proprieta.md` §3.) **Aggettivo valutativo
+già un dubbio. (Sul meccanismo vedi `revisione-e-proprieta` §3.) **Aggettivo valutativo
 anteposto (calco inglese):** *uno straordinario risultato, un meraviglioso esempio, una
 profonda riflessione*. In inglese l'aggettivo sta sempre prima del nome; in italiano
 l'anteposizione dell'aggettivo valutativo dà subito affettazione ed enfasi. → Posponi
@@ -409,7 +409,7 @@ polifunzionali ambigui. → **Regola:** se un periodo supera 35-40 parole o ha p
 > **Dopo:** *«Ho fame, quindi decido di mangiare un panino; ma non è molto buono, perché c'è
 > troppo salame.»* Le quattro frasette non erano quattro pensieri: erano un pensiero solo,
 > con dentro una conseguenza, un'opposizione e una causa — tutte lasciate al lettore. Per i
-> segni con cui si ricuce, `punteggiatura.md` («Test prima di lasciare un punto», «Punto e
+> segni con cui si ricuce, `punteggiatura` («Test prima di lasciare un punto», «Punto e
 > virgola»).
 
 **20. Connettori sovrabbondanti.** *altresì, peraltro, d'altro canto, ciò nonostante,
@@ -419,13 +419,13 @@ molti nessi impliciti; evita i connettori troppo formali fuori registro.
 
 ---
 
-## C. Stile e tipografia (rimandano a `punteggiatura.md`)
+## C. Stile e tipografia (rimandano a `punteggiatura`)
 
 **21. Trattino lungo (em dash) — tell DOPPIO in italiano.** La tipografia italiana usa
 poco la lineetta lunga: si appoggia su virgole, due punti, parentesi, punto e virgola.
 Tanti `—` (o un mix incoerente di `-`, `–`, `—`) = tradotto o AI. → **Regola: il tell è la
 raffica e il mix, non il segno in sé.** Una lineetta spaziata isolata, o una coppia a
-inciso, è italiano legittimo nel testo controllato (vedi `punteggiatura.md` → Lineette):
+inciso, è italiano legittimo nel testo controllato (vedi `punteggiatura` → Lineette):
 non cassarla d'ufficio. Sostituisci con virgola, due punti, parentesi o punto quando le
 lineette *punteggiano* il testo — più d'una a paragrafo, o miste ai trattini. Nel testo non
 controllato le lineette non si introducono comunque.
@@ -454,7 +454,7 @@ L'alternanza è incoerente quando riguarda **la stessa funzione allo stesso live
 citazioni dentro citazioni, menzioni linguistiche e stringhe di codice possono usare
 delimitatori diversi. Non uniformare il codice alle convenzioni della prosa. In rilettura
 controlla che le virgolette conservate non siano state convertite mentre correggevi altro.
-(Vedi `punteggiatura.md` → Virgolette.)
+(Vedi `punteggiatura` → Virgolette.)
 
 ---
 
@@ -546,7 +546,7 @@ verbo: *le dichiarazioni del ministro* per *il ministro dichiara*); riportalo al
 ottimizzare, problematizzare, evidenziare, implementare, efficientare, tempistica, progettualità,
 professionalità, percorso (figurato), focalizzare, approcciare, rapportarsi, interloquire.* →
 Appesantiscono e non aggiungono nulla. Linguaggio diretto. (Repertorio in
-`cliche-e-parole-alla-moda.md`.)
+`cliche-e-parole-alla-moda`.)
 
 **40. Less is more — togli i parassiti.** Regola di Orwell: *se puoi togliere una parola,
 toglila*.
@@ -568,7 +568,7 @@ sentimenti: melodramma, stile a singhiozzo, sottolineature strappalacrime — *�
 l'anima», «la bellezza distrutta», «cosa vedono quegli occhi?»*. Più la materia è grave
 (tragedie, lutti), più il tono va tenuto **sobrio**: *understatement*, non effettacci. Niente
 commenti emotivi indebiti nel testo oggettivo (*purtroppo, per fortuna*). → Vedi anche
-`retorica-efficacia.md` §6 (buona vs cattiva retorica).
+`retorica-efficacia` §6 (buona vs cattiva retorica).
 
 **42. Individuazione — concreto batte generico, se il dettaglio è disponibile.** Puoi scrivere
 *pinguini* al posto di *animali* o precisare il colore di una staccionata solo se il testo
@@ -634,7 +634,7 @@ situazione è complessa. I dati mostrano un calo. Le aspettative erano alte. Bis
 riflettere.* Il contrasto è già leggibile nell'input; non aggiungere *«più complessa del
 previsto»*, che presupporrebbe una previsione assente. → Ogni frase risponda a «perché viene
 *qui*, dopo la precedente?». (Guida
-positiva in `coesione-e-connettivi.md`.)
+positiva in `coesione-e-connettivi`.)
 
 **51. Virgolettati e citazioni inventati.** L'AI produce virgolettati verosimili attribuiti a
 persone reali, o a personaggi generici spacciati per veri: *«Come dice Piero, uno degli ultimi
@@ -642,12 +642,12 @@ pescatori…»* (Piero non esiste); *«Come disse Einstein, "…"»* (citazione 
 Non aggiungere virgolettati non verificati attribuiti a persone reali. Per quelli già
 presenti nel testo, verifica solo se richiesto e se hai gli strumenti; altrimenti conserva
 e segnala il dubbio in nota. Mai spacciare citazioni AI per documentazione. (Collega §5 e
-la guardia sui fatti in SKILL.md.)
+la guardia sui fatti nella guida principale.)
 
 **52. Metafore miste.** Due immagini incompatibili nella stessa frase → effetto comico
 involontario. ✗ *la morsa del freddo incombeva sulla città* (la morsa stringe, non incombe); ✗
 *gettare benzina sul fuoco aprendo una finestra di dialogo.* → Una sola immagine, sviluppala. (Sul
-collaudo letterale vedi `revisione-e-proprieta.md` §4.)
+collaudo letterale vedi `revisione-e-proprieta` §4.)
 
 **53. Pleonasmi e ridondanze lessicali.** L'aggettivo/avverbio è già contenuto nel nome o nel
 verbo: *approccio iniziale, conclusione finale, esperienza passata, periodo di tempo, scendere
@@ -683,7 +683,7 @@ scrittura «estremamente elaborata e chic» che tiene fuori il lettore, l'astraz
 mancanza di un'osservazione vera. → Una forma insolita è legittima quando **porta più chiarezza o più
 forza** (McCarthy che toglie la punteggiatura dei dialoghi); se isola invece di connettere, è un
 trucco. Test: sai dire *perché* hai usato quella forma? Se no, probabilmente è un trucco. (Collega
-`retorica-efficacia.md` → "Errore vs licenza"; `narrativa.md` §6, §12.)
+`retorica-efficacia` → "Errore vs licenza"; `narrativa` §6, §12.)
 
 ---
 
@@ -812,7 +812,7 @@ che annuncia), ma qui l'annuncio non riguarda *la sintesi* del paragrafo che chi
 > sotto (§68, §69, §74) sono anche calchi traduttivi: cercabili come stringhe.
 > ⚠ **§73 (erosione modale) e §75 (slop epistemico) non sono tell *stilistici*: sono invarianti
 > di sicurezza semantica** — toccano il valore di verità, non l'eleganza. Stanno qui per
-> contiguità, ma rispondono al **contratto di conservazione** (SKILL.md): vanno applicati anche
+> contiguità, ma rispondono al **contratto di conservazione** (guida principale): vanno applicati anche
 > quando non stai "cacciando lo slop", e non si "dosano" come una figura.
 
 **66. Slop conversazionale / da assistente.** Aperture e chiuse di servizio: *Ottima domanda!,
@@ -851,7 +851,7 @@ che precede; è slop quando è agganciato a vuoto, sproporzionato a ciò che lo 
 inventa dettagli *plausibili ma generici e non verificabili*: *un piccolo caffè di Bologna,
 Marco, 34 anni, sviluppatore*. È il rovescio del tell della vaghezza: una vividezza che non
 costa nulla perché non è osservata. → Il dettaglio dev'essere **vero** (fornito o verificato),
-non decorativo: vedi la guardia fattuale (§42, §51) e SKILL.md. Falso positivo alto — nomi e
+non decorativo: vedi la guardia fattuale (§42, §51) e la guida principale. Falso positivo alto — nomi e
 dati spesso sono legittimi: il discrimine è *decorativo e non verificabile*, non la presenza di
 un dato.
 
@@ -898,7 +898,7 @@ l'AI inserisce nessi causali che non c'erano (*basato su un'evidenza sempre più
 senza che nessuno studio esista), irrigidisce una parafrasi in citazione, trasforma un *suggerisce*
 altrui in *dimostra*. → Non aggiungere autorità, fonti o causalità che la fonte non aveva. È
 l'unico tell che **non si giudica sulla forma ma sul referente**: applica il protocollo fattuale
-di SKILL.md — verifica solo se richiesto e se hai gli strumenti; altrimenti conserva e segnala
+della guida principale — verifica solo se richiesto e se hai gli strumenti; altrimenti conserva e segnala
 separatamente il dubbio, senza inventare una correzione. Falso positivo quasi nullo — se il dato
 c'è ed è vero, non è slop.
 
@@ -910,7 +910,7 @@ c'è ed è vero, non è slop.
 
 **76. Il valzer concessivo.** Ogni capoverso apre concedendo e chiude ribaltando: *«Certo,
 … Ma…»*, *«È vero che… Tuttavia…»*, *«Sì, … Eppure…»* — in serie. La concessiva **vera** è
-una forza del ragionamento (`retorica-efficacia.md` §6b: ammette il punto avversario *e poi
+una forza del ragionamento (`retorica-efficacia` §6b: ammette il punto avversario *e poi
 lo supera*); il tic è la sua **serializzazione**: ammissioni vuote che non cedono mai
 niente, il bilanciamento come metro ritmico. → Rileggi i soli attacchi dei capoversi (come
 §47): se in maggioranza concedono-e-ribaltano, sciogli — afferma diretto dove non c'è vera
@@ -922,8 +922,8 @@ bilanciamento nella singola frase): qui il tic è la **struttura ripetuta** dei 
 
 **77. Lo staccato pubblicitario a frammenti.** Frammenti nominali in raffica col punto:
 *«Semplice. Veloce. Sicuro.»*, *«Un'idea. Un metodo. Una promessa.»* Il frammento isolato
-per enfasi è legittimo (la frase corta colpisce: `retorica-efficacia.md` §4, e
-`punteggiatura.md` → Punto); il tic è la **raffica ritmica**, spesso in triade (§10), che
+per enfasi è legittimo (la frase corta colpisce: `retorica-efficacia` §4, e
+`punteggiatura` → Punto); il tic è la **raffica ritmica**, spesso in triade (§10), che
 simula incisività senza predicare nulla. → Ricomponi con un verbo, o tieni **un** solo
 frammento — quello che si guadagna l'enfasi.
 ✗ *Consegna al piano. Zero plastica. Disdetta senza penali.* ✓ *Consegna al piano senza
@@ -947,11 +947,11 @@ significa per Z)»* su **ogni** titolo e sottotitolo. Il titolo coi due punti è
 consolidato (saggistica, accademia); il tell è la **serializzazione** della formula — ogni
 sezione col suo bipartito, spesso con *come/perché* + gerundio. → Varia: titoli pieni e
 asciutti per default, il bipartito solo dove i due punti lavorano davvero (tema: tesi).
-(Per la grafia: sentence case, `punteggiatura.md` → Maiuscole.)
+(Per la grafia: sentence case, `punteggiatura` → Maiuscole.)
 
 **80. *Immagina…* come cornice vuota.** L'apertura ipotetico-immersiva di default:
 *«Immagina un mondo in cui…»*, *«Immagina di poter…»*. L'imperativo esemplificativo è uno
-strumento **legittimo** della divulgazione (`spiegare-con-chiarezza.md` §3: *«Pensa ai modi
+strumento **legittimo** della divulgazione (`spiegare-con-chiarezza` §3: *«Pensa ai modi
 di girare un triangolo…»* introduce un esempio guidato che lavora per il concetto); il tic
 è la cornice **vuota** — l'invito a immaginare ciò che si poteva dire direttamente, il
 «mondo in cui» generico che il testo poi abbandona. → Se l'esempio guida, tienilo; se è un
@@ -1000,7 +1000,7 @@ Non trasformare l'audit in metadiscorso nell'output. Verifica che il testo:
 - non sostituisca la parola comune con quella "scelta" (antilingua: *fare* non *effettuare*,
   *casa* non *abitazione*) e usi il verbo pieno al posto di "verbo vuoto + astratto";
 - non tenga un tono più alto del necessario (niente pathos, niente paroloni: un'ottava sotto);
-- rispetti le convenzioni tipografiche (vedi `punteggiatura.md`);
+- rispetti le convenzioni tipografiche (vedi `punteggiatura`);
 - non accumuli avverbi o gerundi senza funzione; conserva quelli che portano informazione,
   cautela o voce, senza applicare un limite numerico automatico;
 - non abbia periodi sopra 35-40 parole senza ragione.
@@ -1011,7 +1011,7 @@ Non trasformare l'audit in metadiscorso nell'output. Verifica che il testo:
 internamente output e input su cinque voci: **entità e numeri** (nomi, date, quantità, fonti);
 **negazioni informative** (polarità, §9); **modalità** (*può/sembra/è*, §73); **condizioni ed
 eccezioni** (limiti, ambiti); **citazioni** (verbatim). Se una voce è in dubbio, **ripristina
-l'originale**: la fedeltà vince sulla pulizia (contratto di conservazione, SKILL.md).
+l'originale**: la fedeltà vince sulla pulizia (contratto di conservazione, guida principale).
 
 **Checklist positiva (non basta togliere — controlla ciò che il testo consente), *dove il genere
 lo prevede*:** **specificità verificabile** al posto della vaghezza; una **voce reale** quando
