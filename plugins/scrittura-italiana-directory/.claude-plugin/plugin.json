@@ -1,6 +1,6 @@
 {
   "name": "scrittura-italiana",
-  "version": "2.21.0",
+  "version": "2.21.1",
   "description": "Skill editoriale per scrivere, correggere e rendere naturali i testi italiani senza cambiarne il significato.",
   "author": {
     "name": "hypnosdesign"
@@ -14,7 +14,7 @@
     "editoria",
     "humanizer"
   ],
-  "privacyPolicyUrl": "https://github.com/hypnosdesign/claude-skill-scrittura-italiana/blob/main/plugins/scrittura-italiana-directory/PRIVACY.md",
+  "privacyPolicyUrl": "https://github.com/hypnosdesign/claude-skill-scrittura-italiana/blob/main/PRIVACY.md",
   "supportUrl": "https://github.com/hypnosdesign/claude-skill-scrittura-italiana/issues",
   "documentationUrl": "https://hypnosdesign.github.io/claude-skill-scrittura-italiana/"
 }

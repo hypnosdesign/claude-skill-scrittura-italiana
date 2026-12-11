@@ -69,7 +69,7 @@ tutti*); definizioni ed esempi originali. `✓` = corretto, `✗` = da evitare.
   Così qual era, qual buon vento, la qual cosa; analogo *tal* (gente di tal fatta).
   In *quale → qual* cade la sola vocale finale *e*, non la sillaba *le*: è un'apocope
   vocalica. Il troncamento può eliminare una vocale oppure una sillaba; non definirlo
-  come caduta obbligatoria di una sillaba. [Crusca, «L'esatta grafia di qual è»](https://accademiadellacrusca.it/it/consulenza/l-esatta-grafia-di-emqual-em/6).
+  come caduta obbligatoria di una sillaba. Crusca, «L'esatta grafia di qual è».
 
 ## 4. *sé stesso* / *se stesso* — *proprio*
 
@@ -239,13 +239,13 @@ tutti*); definizioni ed esempi originali. `✓` = corretto, `✗` = da evitare.
   testo digitato nessuno dei due è un errore e non vanno tolti; un emoji isolato può valere una
   frase (`👍` = d'accordo). Nel **semi-formale** (email di lavoro, LinkedIn) sono un segnale di
   registro: valuta se è appropriato. Nel **controllato** sono fuori posto (`stile-naturale.md` §25).
-- **Maiuscole espressive:** nel digitato lo `STAMPATELLO` vale enfasi/«grido» (`che BELLO!`), la
+- **Maiuscole espressive:** nel digitato lo `STAMPATELLO` vale enfasi/«grido» (*che BELLO!*), la
   maiuscola interna mette a fuoco una parola (`sono IO che…`). Non sono errori ortografici, ma
   segnali paralinguistici. Nel controllato rendi l'enfasi col corsivo o ristrutturando.
 - **Assenza di spazi / *scriptio continua*:** negli sms e nella messaggistica veloce (`nonloso`,
   `Sì,vado.Poi ti dico`) non sono errori ortografici: evocano il flusso del parlato o nascono dai
   limiti del mezzo. Nel testo controllato gli spazi dopo la punteggiatura sono obbligatori: **uno**
-  spazio dopo `, ; : . ? !`, nessuno prima.
+  spazio dopo *, ; : . ? !*, nessuno prima.
 
 ## 11. Congiuntivo: quando si usa, e la *consecutio temporum*
 

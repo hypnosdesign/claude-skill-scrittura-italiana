@@ -358,7 +358,7 @@ termini tecnici) → `spiegare-con-chiarezza.md`; **narrativa** (idea, punto di 
 ## Indice dei riferimenti
 
 - **`references/punteggiatura.md`** — *puritas: i segni*. Una scheda per segno (virgola, punto
-  e virgola, due punti, punto, `? !`, virgolette, lineette/trattini e dialogo narrativo,
+  e virgola, due punti, punto, *? !*, virgolette, lineette/trattini e dialogo narrativo,
   parentesi, puntini, barra/asterisco), più apostrofo tipografico, numeri/date, corsivo,
   **elenchi puntati, richiami di nota**, maiuscole, abbreviazioni e sigle.
 - **`references/dubbi-e-errori.md`** — *puritas: le parole e la sintassi*. Accenti, omofoni,
@@ -480,7 +480,7 @@ E quando la revisione prosegue su più turni (chat o file, vale lo stesso):
   2003) e *Manuale di retorica* (Bompiani). Dubbi ed errori comuni: M. Trinci, *Le basi
   proprio della grammatica* (Bompiani, 2019). Concetti e regole sono patrimonio classico e
   fatti della lingua; testi ed esempi della skill sono rielaborazioni originali.
-- Stile/anti-AI: adattamento italiano di [Wikipedia:Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing)
+- Stile/anti-AI: adattamento italiano di Wikipedia:Signs of AI writing
   (WikiProject AI Cleanup), ampliato per i tic dell'italiano.
 - Costruzione del testo, antilingua, affettazione e cliché: C. Giunta, *Come non scrivere*
   (UTET, 2018); con i classici a cui rimanda — I. Calvino, *L'antilingua* (1965); G. Orwell,

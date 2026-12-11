@@ -28,7 +28,8 @@ marketplaceFiles.set(voiceScript, voiceTool)
 
 const directoryFiles = new Map(common)
 const directoryManifest = JSON.parse(readFileSync(join(marketplacePlugin, manifest), 'utf8'))
-directoryManifest.privacyPolicyUrl = `${directoryManifest.repository}/blob/main/plugins/scrittura-italiana-directory/PRIVACY.md`
+directoryManifest.version = '2.21.1'
+directoryManifest.privacyPolicyUrl = `${directoryManifest.repository}/blob/main/PRIVACY.md`
 directoryManifest.supportUrl = `${directoryManifest.repository}/issues`
 directoryManifest.documentationUrl = directoryManifest.homepage
 directoryFiles.set(manifest, Buffer.from(`${JSON.stringify(directoryManifest, null, 2)}\n`))
@@ -56,8 +57,22 @@ risponde al brief o rischia di attenuare un tratto documentato della voce.
 directoryFiles.set(voiceGuide, Buffer.from(voiceText.slice(0, measurementStart) + comparison
   + (nextSection === -1 ? '' : voiceText.slice(nextSection))))
 
+// Nella variante Directory i collegamenti alle fonti sono nel README.
+const citationLink = /\[([^\]\n]+)\]\(https:\/\/(?:accademiadellacrusca\.it|en\.wikipedia\.org)\/[^\s)]+\)/g
+const punctuationGuide = join(skill, 'references', 'punteggiatura.md')
+for (const path of skillFiles.map(file => join(skill, file))) {
+  const editorialText = directoryFiles.get(path).toString('utf8')
+    .replace(citationLink, '$1')
+    .replace(/`([^`\n]+)`/g, (span, example) => {
+      if (/^[\w/-]+\.md$/.test(example)) return span
+      if (path !== punctuationGuide && !example.endsWith('!')) return span
+      return `*${example.trim().replaceAll('*', '\\*')}*`
+    })
+  directoryFiles.set(path, Buffer.from(editorialText))
+}
+
 syncPlugin(marketplacePlugin, marketplaceFiles, [manifest])
-syncPlugin(directoryPlugin, directoryFiles, ['README.md', 'PRIVACY.md', join('.claude-plugin', 'icon.png')])
+syncPlugin(directoryPlugin, directoryFiles, ['README.md', join('.claude-plugin', 'icon.png')])
 
 function syncPlugin(plugin, sources, maintainedFiles) {
   if (process.argv.includes('--write')) {

@@ -199,7 +199,7 @@ Floridi). Non sono ornamenti: sono il modo in cui l'astratto resta camminabile.
   segue…»*).
 
 > **Tono.** Nei tre autori, **quasi zero punti esclamativi**: l'enfasi viene dal ritmo
-> (un periodo breve e secco dopo uno lungo) e dall'understatement, non dal `!`. La meraviglia
+> (un periodo breve e secco dopo uno lungo) e dall'understatement, non dal *!*. La meraviglia
 > si mostra, non si dichiara (→ §8 anti-hype). Per la *voce* — opinione, prima persona,
 > ironia — vedi `stile-naturale.md` → «Dare voce».
 
@@ -212,4 +212,4 @@ aneddoti) → **numeri contestualizzati** (confronto, scala, conversione) → **
 governati** (quelli del lettore, non della fonte, *glossati* al volo) → **metafore chiuse**
 (mostra dove si rompono) → **essenzialità** (taglia il non necessario, tieni la ridondanza
 utile) → **chiarezza, non semplificazione** → **zero hype** → **mosse del divulgatore**
-(glossa lampo, domanda-motore, segnavia; enfasi dal ritmo, non dal `!`).
+(glossa lampo, domanda-motore, segnavia; enfasi dal ritmo, non dal *!*).
